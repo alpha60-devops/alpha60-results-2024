@@ -72,9 +72,9 @@
       "sha256": "2c2f346b812d459c184171724dbfec9479df3af00fab76e7cc9d290a4e6cef3e"
     }
   },
-  "coverage_sha256": "1607c38be3e419a64c887968e8826bf278ec810b497c1d6d167c63e3b67b49e5",
+  "coverage_sha256": "66b51a263cc623735ddd4afec4569195a0062ac66dade0d744d3efe2f29b4e4a",
   "published_files": {
-    "docs/itemized/for-all-mankind-410-sample-cache-audit.md": "8d20535d2bee89e9ff04888a263e930f52b403d6087a3aa7271d8f26570b6752",
+    "docs/itemized/for-all-mankind-410-sample-cache-audit.md": "78301f023d454f221a3f19edfe17c5dd7a54b2fcb97a37cc388bb224f49cdc1b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/for-all-mankind-410-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "f720b30ba7a14b7e3c6a84428f1a3eea0fdb00eb76798c4dcdb0f62c6558a729",
     "docs/itemized/figures/for-all-mankind-410-cumulative-detail-btiha-itemized-by-bytes.svg": "e16888a847a4b5bcf3071e8d2b74b08965f435027892ddeeb0daadf632d1b3d6",

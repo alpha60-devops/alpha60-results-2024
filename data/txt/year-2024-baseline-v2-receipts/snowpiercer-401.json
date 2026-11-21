@@ -72,9 +72,9 @@
       "sha256": "1ac9b995b67c75b67d91c33cbab41db0b336992d290ae25c5250ea5160595c12"
     }
   },
-  "coverage_sha256": "0cde0b76d06a5b212d4b7cab2b4ff670eb917e48552becde1bfa282425efc1af",
+  "coverage_sha256": "a2e83be861213e795670fe50bff577880a4a3469cefaf97c0241d6d2d295d09d",
   "published_files": {
-    "docs/itemized/snowpiercer-401-sample-cache-audit.md": "176635c8e3707343401020633c8f279466c3ea25eb5f06a65b313abdeeada2c0",
+    "docs/itemized/snowpiercer-401-sample-cache-audit.md": "0f7955f627effff5aabd71b707f8dde39377868d22b787b4055b715c549836ab",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/snowpiercer-401-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "a491e02afb2170d04ffe5885b9a796f872af13dc19b8ce7bc9859fe73313c2e5",
     "docs/itemized/figures/snowpiercer-401-cumulative-detail-btiha-itemized-by-bytes.svg": "45b378247198ce3a0e785e1a0fb72a46cec0331f3ae21f0b29d516eb2a27b18c",

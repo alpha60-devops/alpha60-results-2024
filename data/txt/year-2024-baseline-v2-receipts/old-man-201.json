@@ -72,9 +72,9 @@
       "sha256": "95bb1690fc50c7839f3e5198e74cc03500b93b8daee2216847ca706accfd78cd"
     }
   },
-  "coverage_sha256": "065e5563f18a3beadaf302d7feb75728e380fef08a720998859636693f5d5f5b",
+  "coverage_sha256": "fd296b0a7c9739be34b1a7a4255ad76597689a867e95202ca97855f48642e643",
   "published_files": {
-    "docs/itemized/old-man-201-sample-cache-audit.md": "e078b4120aec059c5d8a933a432f4a2e098b7ce3868bda8c2d4900adab20fc7d",
+    "docs/itemized/old-man-201-sample-cache-audit.md": "4f07e2726b8bcb2a89210f2d29ed2efc44cfa4d47e28cec4fd1c97775f9cb267",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/old-man-201-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "36f97130a6d0eda05aff135fb637b128afc3582383524c022ac8e9711b3a7c8f",
     "docs/itemized/figures/old-man-201-cumulative-detail-btiha-itemized-by-bytes.svg": "01415a24c7c02410238d45652f0a843061628e97d3fd9415ae04a6573c3bdf15",

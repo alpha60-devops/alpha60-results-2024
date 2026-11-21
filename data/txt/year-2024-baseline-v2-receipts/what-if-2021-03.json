@@ -72,9 +72,9 @@
       "sha256": "6b40d8da2a4c29d13db06a079d0698aa84e920c7a987a03117f38fd7d073d349"
     }
   },
-  "coverage_sha256": "a502d6561a6e407fffa70b85d36a246fd0ae4653cc3babbc4e70dda8c068c110",
+  "coverage_sha256": "75e40c44a445546dccfb1ef5daa0575ed7584e137a5b89b287ce85463a3574ea",
   "published_files": {
-    "docs/itemized/what-if-2021-03-sample-cache-audit.md": "48b8c314724bbb4d21b23498ce6e9fcd26eca2be5d1e750484bd707720f91208",
+    "docs/itemized/what-if-2021-03-sample-cache-audit.md": "e70793aed9eb3458606eeb3b6e2c7414e3de0858921e02f17938bd9a50f22909",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/what-if-2021-03-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "d286548fde72503e228e168ef3868c7d6af5a1a24152d6aea1bc5a25c48dd722",
     "docs/itemized/figures/what-if-2021-03-cumulative-detail-btiha-itemized-by-bytes.svg": "30ae198796200523399e4da654d997c1c3a46a54cdc2de543d76c064c54c0822",

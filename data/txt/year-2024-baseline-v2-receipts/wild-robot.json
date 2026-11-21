@@ -72,9 +72,9 @@
       "sha256": "a47659a0cb491bed03e2bffa9aa43af14e30be83d3e1f18004b1b210ccf8caa7"
     }
   },
-  "coverage_sha256": "7c55e127fcf18bbfa295451682214311ca4ba72e5ca0adef34cca09df61ba073",
+  "coverage_sha256": "e799929d258821d3510a66d7a661d66f6dc4a8fd0da835df5e1600817d51fb0a",
   "published_files": {
-    "docs/itemized/wild-robot-sample-cache-audit.md": "f43765cc85e000f42ca8ae3f27e01cd9b0fb12a6006c8d10d5b20e5ee6b68cc8",
+    "docs/itemized/wild-robot-sample-cache-audit.md": "014d9489f217d2227bb55a6deaf8e2b7555d61317c92d9c3c8b40b7e3b6bc3e3",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/wild-robot-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "ab771028a5209f896dc9ddd265da1313c0daca925f2d6f2c29dd88a934b955aa",
     "docs/itemized/figures/wild-robot-cumulative-detail-btiha-itemized-by-bytes.svg": "5e3eb8f4cc098a0f923c8fbeff171c0456e149087da9e7ee89eff90a13267348",

@@ -72,9 +72,9 @@
       "sha256": "ce866375e374b1600d8982bd5fc50ba4e2dfcbd980a690a178a250f55fd39408"
     }
   },
-  "coverage_sha256": "fdc7a0877cc1b977ee918e498e0b61cc9177b2c6b212c6ffdddc2c9608093c47",
+  "coverage_sha256": "b793b41a8705dd4b785c63cd0f6f21a597e470c5b6224d8615f64c82f4c18ce8",
   "published_files": {
-    "docs/itemized/interior-chinatown-01-sample-cache-audit.md": "8e69445b4ae33f9137e7e23a0c716e48feaee15c3be75953ad0db338924b7450",
+    "docs/itemized/interior-chinatown-01-sample-cache-audit.md": "49adacf2db80adedb2f8af30ba07f710271ddbc1c6fcee3b260e6f6088476128",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/interior-chinatown-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "ac1173e82d258995de9a3a94b33b16d4a8377c95cac7e55cb48131e288dd33a3",
     "docs/itemized/figures/interior-chinatown-01-cumulative-detail-btiha-itemized-by-bytes.svg": "ba4559ef2f8cbadd9571c93dc8a710937257d14960f244bb9db7ac2e0fbe94b5",

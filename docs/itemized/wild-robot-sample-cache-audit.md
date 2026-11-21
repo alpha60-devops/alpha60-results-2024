@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T21:58:09Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/wild-robot.xz`
 - Hour directories: 4400
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 3 (136 missing hours)
 - Missing days: 5

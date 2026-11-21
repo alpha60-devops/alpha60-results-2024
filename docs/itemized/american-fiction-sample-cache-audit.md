@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T16:48:38Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/american-fiction.xz`
 - Hour directories: 2457
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 2 (42 missing hours)
 - Missing days: 1

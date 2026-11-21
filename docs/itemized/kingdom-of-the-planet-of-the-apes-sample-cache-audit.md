@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T20:35:34Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/kingdom-of-the-planet-of-the-apes.xz`
 - Hour directories: 4363
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (1 missing hours)
 - Missing days: 0

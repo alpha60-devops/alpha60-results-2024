@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T17:40:47Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/fargo-510.xz`
 - Hour directories: 1673
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 0 (0 missing hours)
 - Missing days: 0

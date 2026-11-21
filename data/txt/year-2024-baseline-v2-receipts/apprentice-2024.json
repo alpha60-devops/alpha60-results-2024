@@ -72,9 +72,9 @@
       "sha256": "0771daad46394f53746b3fde2a7c8e847520e8d3da7d84fb3247b5e26a7e7178"
     }
   },
-  "coverage_sha256": "3e1dd23b950b0d68a0e3e648ea67e4b5cb3d98d2e9bede8ee96d24ada160fff3",
+  "coverage_sha256": "addf0da9cf1db51b6738a384971158a3873a484e3a837d8027417299fc337c1e",
   "published_files": {
-    "docs/itemized/apprentice-2024-sample-cache-audit.md": "e45f10cc0481897a8d656630c61490cd762ee92c62690d206f959b05f65c757c",
+    "docs/itemized/apprentice-2024-sample-cache-audit.md": "aeebfd9776c1d46ac2c7a9a529e6c9ebc8c16593b83359b40543261d3863b7d9",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/apprentice-2024-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "b44161e8c82c2476547c8996c054d20cc1d87f415d8f7a7d8358465451507c2c",
     "docs/itemized/figures/apprentice-2024-cumulative-detail-btiha-itemized-by-bytes.svg": "8796ae17c385572b2663a35b1edfe44deb028de45773022007e8fe487744ba1b",

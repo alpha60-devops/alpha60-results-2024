@@ -66,9 +66,9 @@
       "sha256": "a8a74e6d283270d9ed24d517bf31d261f70e58ed4767ceb3fb9d1c21c97be69e"
     }
   },
-  "coverage_sha256": "b5491298202bcb182783d1072d110e7ff8c523b281b373f48cc3136031c2f918",
+  "coverage_sha256": "ed35b231462c3fd8c31196ce418ed33205ec48020b3abc75685bac78d3dac7b7",
   "published_files": {
-    "docs/itemized/american-fiction-sample-cache-audit.md": "825f9fee53cc9a2927a30607d14578a4bffa0f02aa4ab8b639b000780040f2d0",
+    "docs/itemized/american-fiction-sample-cache-audit.md": "8de374423604fdbbe4fa4cd4bf360b33b13485749578f28b7dc72b5dc88dd0af",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/american-fiction-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "aab69923dadc346b230c7b3f5b053f279a8339c8f3c865963ee4fb809ac685c3",
     "docs/itemized/figures/american-fiction-cumulative-detail-btiha-itemized-by-bytes.svg": "853749c0ea6316e39b0ce3ee8db6e8cd6c30712f352351abb508cb6871e72d3d",

@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T17:26:10Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/diplomat-02.xz`
 - Hour directories: 2497
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (7 missing hours)
 - Missing days: 0

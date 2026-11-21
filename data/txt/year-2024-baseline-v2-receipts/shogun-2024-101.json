@@ -67,9 +67,9 @@
       "sha256": "8e6f697394490558e9fe2705971b9b8eb21e75a54e362726697c08452f9d7ca2"
     }
   },
-  "coverage_sha256": "55ab36fd967578ed9299fa47e1d4661771cc1001e627369719322318c4d4c15b",
+  "coverage_sha256": "66df88b83c876a14be64d37a27a28feff544a4c5cdb12d822cb026d7d6148ea6",
   "published_files": {
-    "docs/itemized/shogun-2024-101-sample-cache-audit.md": "7f1efe01693d0a3020c3ec62c7dd72af00dcbf30774ea9c3ecff3b463a4ca60c",
+    "docs/itemized/shogun-2024-101-sample-cache-audit.md": "9faeab09ccda7d780a50c540e8e0e6696ae441a2b947538ea65019c27c95c5cf",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/shogun-2024-101-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "b6cc9088035e18630989acb16936090a674b68794b925ccfc578a28cf68bdd77",
     "docs/itemized/figures/shogun-2024-101-cumulative-detail-btiha-itemized-by-bytes.svg": "756db726359c317fe63649ffde328bbf6ffc45431f6f41b2fc93785a368590c4",

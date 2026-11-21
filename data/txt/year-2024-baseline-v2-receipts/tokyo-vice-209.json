@@ -78,9 +78,9 @@
       "sha256": "9ebbebc5c2cce41cb9c396160e98bcd6879b948425857c1d00f6a464102cc8d2"
     }
   },
-  "coverage_sha256": "0596f7002176162b357577095bec114d7a00be9af9465bd2c53f0cbe2d992e65",
+  "coverage_sha256": "90385f5079e070721e1e2c76c295eb358b80283c4656f1478ea99ffd663c3c58",
   "published_files": {
-    "docs/itemized/tokyo-vice-209-sample-cache-audit.md": "fafa14c9e444c81363238b735497944203ea827ce043d91846f33f5629909323",
+    "docs/itemized/tokyo-vice-209-sample-cache-audit.md": "57f0f98c0a072a33dfcee25599d29b93b5f43dcb5d57abcb21f7b930a762bcda",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/tokyo-vice-209-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "17b7d6c1530b60e9339d4a171d12e41085aaa033390cfe8cca61c0f8c5f1c568",
     "docs/itemized/figures/tokyo-vice-209-cumulative-detail-btiha-itemized-by-bytes.svg": "715ee22ab08dd24abd0bb49d2b22617026b77d7d7c6b593ac3f3db9f1e0be112",

@@ -72,9 +72,9 @@
       "sha256": "a945bfecd7aad76144402c4a5b9e9c8627edfc9b5e20b09226497d51b7522183"
     }
   },
-  "coverage_sha256": "b309602ae5a34d633ea37b7bc1ebdb44ff8713d96efb1cf891e1163b1653c9dd",
+  "coverage_sha256": "6ccf593c7c0dfbe66248000ee37e9686ffd3111cf69606c94e45d0d52781f872",
   "published_files": {
-    "docs/itemized/emilia-perez-sample-cache-audit.md": "e9851e82e6e332f4b48f4ef72cdd3b16b77e070492b0db0b42fab573f5ae636c",
+    "docs/itemized/emilia-perez-sample-cache-audit.md": "c3af23a6f1e06b25a4334d19d61018ecbd50779c2a675c717bd0f3dde42f49d5",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/emilia-perez-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "d4445439e4f7981b212bb1689b4d1540fdcf580dccadc561aa9fe5c6d1d4e9f5",
     "docs/itemized/figures/emilia-perez-cumulative-detail-btiha-itemized-by-bytes.svg": "7eb27289e164af75dbfaa48f297346e8842984b0d060a690a95237efef3d8ae0",

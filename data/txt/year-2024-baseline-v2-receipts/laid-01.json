@@ -72,9 +72,9 @@
       "sha256": "d373ca57d9e4bca14a0d8096637611643bc01c186adcf8a966baa310bc0f80c0"
     }
   },
-  "coverage_sha256": "05305f3d8ad4aa64a84b6498c6e394c6d87540c68ba0a4f7b6ad499d41c26c81",
+  "coverage_sha256": "1416154e281ac066ff37ed45613bd69d30b55f3e3d1c62dd75ef3a6f01a78dea",
   "published_files": {
-    "docs/itemized/laid-01-sample-cache-audit.md": "75edb0eaf63221e1e10c92b94469878348abdaa736c0837b6d46a9d1290dcc06",
+    "docs/itemized/laid-01-sample-cache-audit.md": "a6640a1b969c34ffdc00a9772fe73748083d74a652dca639752a52e094a81d45",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/laid-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "c879ccef19e4939ed13825519e593854070961543defaa3985d5775052272e61",
     "docs/itemized/figures/laid-01-cumulative-detail-btiha-itemized-by-bytes.svg": "cdbea1245dd976da41155d00ce995b291229984f21a3ccff65be38cf30e26743",

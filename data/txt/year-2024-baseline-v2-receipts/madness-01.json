@@ -72,9 +72,9 @@
       "sha256": "dc4f429b331249d5aa7a3b565562bdc1a270292d7ca17a2f44b42b073582b6d5"
     }
   },
-  "coverage_sha256": "a0a1c2a5ed59188748f500def8e0edcd06643ef73acc9ea7a3553bbfb16771b6",
+  "coverage_sha256": "b2150c0234ba635f9b14b0b2e50e40bbbe9b0b93dc9f5b91173e24696eb4691b",
   "published_files": {
-    "docs/itemized/madness-01-sample-cache-audit.md": "c4d90d48cdc3e3a484b13e83f50683b34f1544a50f2011212b1d21ada1bafecd",
+    "docs/itemized/madness-01-sample-cache-audit.md": "0482522c56db61745248e079077d708072c17825e456d8bed6fc5d1d7cbda9a5",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/madness-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "f4356ca026ae185813282ce0fee26f1cb89eba14e24e664ca2878ccad116bf2f",
     "docs/itemized/figures/madness-01-cumulative-detail-btiha-itemized-by-bytes.svg": "316bbeffd6e3a1e49409826b2532a73c6acd22a726edc5affa4a8564b34f1c3d",

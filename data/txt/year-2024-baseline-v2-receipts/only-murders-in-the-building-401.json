@@ -72,9 +72,9 @@
       "sha256": "d81a9219bcf3c0ec5272040f9c8b3a03906461b26e39bb573461bdc16976036c"
     }
   },
-  "coverage_sha256": "7b538d60ac4c32d20a327e576cc6e9c24ea71b59de3a8a163dc8f3ceccbecf76",
+  "coverage_sha256": "43459253250156d38aff4562df12a82b27c80e30f70df130e81fc5087399202b",
   "published_files": {
-    "docs/itemized/only-murders-in-the-building-401-sample-cache-audit.md": "d971c743380b0496df0f4b2a7884c0f79566034cb359aba28f21c5d39696cc71",
+    "docs/itemized/only-murders-in-the-building-401-sample-cache-audit.md": "19ec2c69cc696116635089fbe8ee01c028506602ab10d827f30fe4b6f77904fc",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/only-murders-in-the-building-401-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "7d9e10ccfc0653d6d6e5d51a78a4b72620257ef2bbe468cd4ec9adf5d8231eeb",
     "docs/itemized/figures/only-murders-in-the-building-401-cumulative-detail-btiha-itemized-by-bytes.svg": "1b7d831a37ae3c6dfa1bb0dcea74b16d4f140cecab31bcbc1ee0d2547cf35314",

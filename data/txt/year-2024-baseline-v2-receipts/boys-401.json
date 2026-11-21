@@ -72,9 +72,9 @@
       "sha256": "7d9112d0333250bea135eed8eae4b354d3ed0aa97719c295fb78b7cb31811325"
     }
   },
-  "coverage_sha256": "edf46de8824376f22b754be25018548b5cc801c137318a563f4c7f54396194b7",
+  "coverage_sha256": "993405994d45c428ba9423b5dfbc3fde41eee170733b7a02319ced62e010caed",
   "published_files": {
-    "docs/itemized/boys-401-sample-cache-audit.md": "19dd850fc0bc40276027a39bc84a4a3e939542de94cd7ca0fcb36273143e00d2",
+    "docs/itemized/boys-401-sample-cache-audit.md": "6c961dc74bc91806928cdb6615a2ec92c70b639365180dfdc6b836afad7ef777",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/boys-401-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "70e1c144061a8c31d3637552b965d91efe2e2f2f92f2d63da68b583fa8d0ec81",
     "docs/itemized/figures/boys-401-cumulative-detail-btiha-itemized-by-bytes.svg": "a62626e37d303f080a8b96adb8c89cff159ac88432414db863a76b701b5cb061",

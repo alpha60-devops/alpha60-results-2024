@@ -72,9 +72,9 @@
       "sha256": "9b046c7ceb8ef4bf55b032e25bce0ab6d3c8c4356b4fe6ef4fdaa298c20f8f65"
     }
   },
-  "coverage_sha256": "68b4cbaa1bdca888f920ab1a4a9b6ae4cac578ffbecc2c4112bf97a454eb1758",
+  "coverage_sha256": "07a4681bdbfce8bd4db4f958f641ddb23deadd527ba4c89125e1834b64772550",
   "published_files": {
-    "docs/itemized/monsieur-spade-01-sample-cache-audit.md": "f82a56d2d0af615b482141ba0a7bbba6ca14bee5960e3c43ad54f7ff8ae4c5cd",
+    "docs/itemized/monsieur-spade-01-sample-cache-audit.md": "22b5a12fc56f4a71cc3f1e58794122877171474ac372324827ffd90f2af1a43f",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/monsieur-spade-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "cd48c7879bda62fc320b8a8666f3bc1c309a3c75b3bfe9bb7603cf82f55e23bc",
     "docs/itemized/figures/monsieur-spade-01-cumulative-detail-btiha-itemized-by-bytes.svg": "84ff3e1488e19617e87e5aa4432bb4229383c6c547d2b9c3b78ca66a5fc165d6",

@@ -72,9 +72,9 @@
       "sha256": "01a3c9ebaa2b720d4b05ca870ef4e071521e304b691663088c31d3e864c3b216"
     }
   },
-  "coverage_sha256": "4785bafc09ef8ed3aa0cc7d0faf28b128e718dc1f7ab729a686c4d30536eee04",
+  "coverage_sha256": "c3c4f90ae51f9837f726c84cd997c70d206bd022b2a80fc22fcf88d117bc111b",
   "published_files": {
-    "docs/itemized/penguin-101-sample-cache-audit.md": "86fd82a95fc0214fa86aa8eeeffa8299de3ab5188aa9df4ca51635dbf7aef69f",
+    "docs/itemized/penguin-101-sample-cache-audit.md": "254136e651e0dceacfb2f4a7254c756b57ad3ce9e9fa7ce619d43554e8b3b5f0",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/penguin-101-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "d8d91efbc98211caac04cbed2a40590c53f3410392d99be422e4e4f73c5dc847",
     "docs/itemized/figures/penguin-101-cumulative-detail-btiha-itemized-by-bytes.svg": "e64438d3965bcbe8c2f6b21a3eea1d67e27a5927f81f58b967981cce1c1a2708",

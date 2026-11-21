@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-21T05:55:26Z
 - Sample directory: `/home/bkoz/src/alpha60-samples/laid-01`
 - Hour directories: 2666
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (1 missing hours)
 - Missing days: 0

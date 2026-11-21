@@ -72,9 +72,9 @@
       "sha256": "3e943aa57a159490ee40c924a2e6dbfa86835dd93399afe7cd0b94a2f73685af"
     }
   },
-  "coverage_sha256": "7b99770c86b8bf395be775b965aa8408dedd625d1d3c34e0e0a8201861ce4237",
+  "coverage_sha256": "a5962cfa771892c1a1bbbcca10bfb0e946f7121cbd04a6bbd06aa274ffb16576",
   "published_files": {
-    "docs/itemized/agatha-all-along-107-sample-cache-audit.md": "2f4ec6766b6366da65cc965a772dfea53e184cad40e35c7078df90996be7d076",
+    "docs/itemized/agatha-all-along-107-sample-cache-audit.md": "16c0d3a5c1f40b82f90965be9b6465d5db6be04a951f944d997d346a007fe541",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/agatha-all-along-107-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "3bd878bcb660ad3ca0e115ee82b87810d7cb395d234dba05010b3ae71b0c4a58",
     "docs/itemized/figures/agatha-all-along-107-cumulative-detail-btiha-itemized-by-bytes.svg": "e416e7100035f989526ab1b012007dfb9de84f7ea82cbe2c4748894eac45977e",

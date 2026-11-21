@@ -66,9 +66,9 @@
       "sha256": "3c9cc36a50c24c095345b1586606348b3d63a48fa5f609027f2bbae5dd2afb95"
     }
   },
-  "coverage_sha256": "000ea0b3ffdcee92dad0d72b21e15116021881d4552ce3652ff44bc11c361061",
+  "coverage_sha256": "130660bbebcebf60fa5b7775ebd0e59c84067d56aaeaceffd9ea53fa2fca1ead",
   "published_files": {
-    "docs/itemized/bad-monkey-109-sample-cache-audit.md": "151208cd00da8808aecf8f6b1708e57b6fa56a5679a64d8935f95b2d7f4bd00f",
+    "docs/itemized/bad-monkey-109-sample-cache-audit.md": "4c7a565f4831fa9e9443dc14f8d67240e3a0df12d834b4df445892a0e2781e29",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/bad-monkey-109-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "198a1e6ce86e188e62f4f58a8ccf58094f81509f0c4b5c98c085bdff978cd933",
     "docs/itemized/figures/bad-monkey-109-cumulative-detail-btiha-itemized-by-bytes.svg": "b485abfaec6162012ff8b2c97a3df039a752d121c234050974649595bf9cdca5",

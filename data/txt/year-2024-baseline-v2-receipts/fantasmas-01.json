@@ -72,9 +72,9 @@
       "sha256": "0e26fb23b1b2638ca16ad2422f764e98bc37debbe97580b9f5be74eec7b0e4dd"
     }
   },
-  "coverage_sha256": "f6f31668e351c3391e0e61a2a7f4394201d819b1a2054c6d05038fa145c12545",
+  "coverage_sha256": "ab30d22fb7f159fa086259f8886e97006b81d41765d168cb15752ede594ee24d",
   "published_files": {
-    "docs/itemized/fantasmas-01-sample-cache-audit.md": "aa9510f354e9bca103a87630f7957a216fd9719fc8867e76296d0b1ab00df5d6",
+    "docs/itemized/fantasmas-01-sample-cache-audit.md": "85214625ddfb37651caef3a17adea17ed2b7fd68b07e995aedaed8ab622a2a14",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/fantasmas-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "eb64ce0af27923c677e31ca7a82775450062a93757fc34dad5ca6edd83a21bad",
     "docs/itemized/figures/fantasmas-01-cumulative-detail-btiha-itemized-by-bytes.svg": "bdd5ba4092fe0e58a525577609a25d9e64acd52da9dfbd691b877c54ca27e064",

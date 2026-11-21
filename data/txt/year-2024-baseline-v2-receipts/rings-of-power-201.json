@@ -72,9 +72,9 @@
       "sha256": "7ba751b99ca9878898980325b0196ae866831150df3ba39c149f1d2f650af873"
     }
   },
-  "coverage_sha256": "5bd457f00667341e602cad5ac6ab983b954c304c0acddb066cb7bbd9962a7133",
+  "coverage_sha256": "5ac83e277f33003c1b044faf9094918beb2597656410a14ce08b9e236cf3944f",
   "published_files": {
-    "docs/itemized/rings-of-power-201-sample-cache-audit.md": "95e3d9e4d9403d88dff2aa75e46ef688c613151c82c0aa08b6237c894ec061c8",
+    "docs/itemized/rings-of-power-201-sample-cache-audit.md": "287ab8e983fded01cdf776b004eb0cb6dc923e6c70d75d5a26321000862f69d9",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/rings-of-power-201-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "7f7c33eb1b8baa72a4bfdc5d178dd44cbd94e5b6fc654adf66142bb4deeec731",
     "docs/itemized/figures/rings-of-power-201-cumulative-detail-btiha-itemized-by-bytes.svg": "0ba0271358915bb91a9a105eba612aa56d11f72456ed3cd6f601c03e7af0a0f1",

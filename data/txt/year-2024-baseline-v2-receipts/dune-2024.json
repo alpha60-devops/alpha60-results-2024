@@ -72,9 +72,9 @@
       "sha256": "0a34792a167ce94f3ee5c2b2fd187a97bab0f0ef7f0d20ed1b0c23e2e3331c26"
     }
   },
-  "coverage_sha256": "fd7bd763fc0f7b009fb5a10cab8b2c78819c5e867a1444513b28271a8f5d0c82",
+  "coverage_sha256": "4615b187d1b688daee73a1241cac5f305a0b41ed1a2ce7754eb64ccf4cfdcaf7",
   "published_files": {
-    "docs/itemized/dune-2024-sample-cache-audit.md": "d5187b6f0523f6a5f096f4a2fb38e5942851388b7001347f1ea2821d4a071d70",
+    "docs/itemized/dune-2024-sample-cache-audit.md": "81ed8969a6c43014db0dde521a72e59c2c43e64082946ed6ddb8c4cba1b41eb6",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/dune-2024-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "42fdedce9f706cb82d393a19eda13b60a60d94d296dd56b99d063421dcb2e573",
     "docs/itemized/figures/dune-2024-cumulative-detail-btiha-itemized-by-bytes.svg": "527061ebc51b58e133cddce8b8b7b9ef74f0a79d54073c9aa04ab58a58c36d43",

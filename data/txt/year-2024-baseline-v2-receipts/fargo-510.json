@@ -72,9 +72,9 @@
       "sha256": "7f59e42dd37f4c6ec9c406de9bddf0378f8bb93f7b4382293e04065061f3163b"
     }
   },
-  "coverage_sha256": "e56426422111e122771ddb13369e3583e10f1c7507dc800e3eff0ad342ac8044",
+  "coverage_sha256": "bfb41a7423bf98c781b530d46f6030972158a106adc10cf40f556c0a0bcd72bc",
   "published_files": {
-    "docs/itemized/fargo-510-sample-cache-audit.md": "1175893821d34b3d90bf427895db161ff1663c6b7d215331bcc9091ca15fe33a",
+    "docs/itemized/fargo-510-sample-cache-audit.md": "a5519279b9623eea7ae3578d6388a0282be0c8f361b80f58cd5f0e771000b50b",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/fargo-510-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "15478cdaca0aad30fab845f67eed6a3056189df6a0944eed10e577daefc2e685",
     "docs/itemized/figures/fargo-510-cumulative-detail-btiha-itemized-by-bytes.svg": "e7dc0eebd0832cc5d8ac6dccb113ffd75f73e8b86d0c48db9c1f147dc9dbdcbd",

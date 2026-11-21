@@ -72,9 +72,9 @@
       "sha256": "dc0a4fef08f93577562c8b79ac98e1dc0600edffc267ecf6671ee43f89b77553"
     }
   },
-  "coverage_sha256": "6970f17dd71bd8e52bc04615193b82f9f103c25fc9aa9a20b343df29a4ab2e0b",
+  "coverage_sha256": "fc5e59d245bf5074b0117ac99263833dcc07ee059496e53fae6dbf7e6b415a10",
   "published_files": {
-    "docs/itemized/hit-man-sample-cache-audit.md": "d22f37f89bd1eec4d8a99ef08e9a19e8715823c8a9538e9a2ac997c9b316fd55",
+    "docs/itemized/hit-man-sample-cache-audit.md": "97f37bfd4db38aa345fe618a375d68287f7ab1484f5459850fda038d8980650a",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/hit-man-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "0de0da905e90f18993a43e93477ccafbb07fce8baaac47c04d3d7d61110df9f4",
     "docs/itemized/figures/hit-man-cumulative-detail-btiha-itemized-by-bytes.svg": "41d8d1f251af7137aa3fc6eea397d73c30097436c45e5a33930b4181b20c5b25",

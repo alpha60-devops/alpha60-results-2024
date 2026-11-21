@@ -72,9 +72,9 @@
       "sha256": "3fee9ed5cc1f1722163c70b1f95fe974773db39e098ec44645a166ccb2fcc6a8"
     }
   },
-  "coverage_sha256": "7cbc0e0933d706ca905d15bf66e4897602c45559f89eca650a38d65ba85efd66",
+  "coverage_sha256": "15ce28009fbc91c3d8220d85f0963f14b0dd9bf786a0bc66aeed5d5e3142fb41",
   "published_files": {
-    "docs/itemized/special-ops-lioness-201-sample-cache-audit.md": "95923dd5670eab71dad09269784354475b9f2c638493168111d993dac6b4d25c",
+    "docs/itemized/special-ops-lioness-201-sample-cache-audit.md": "4dbe64c8f855fc3980235e9b88b1984d8bee34a0f240b3d27885aba9950daadf",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/special-ops-lioness-201-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "05945014ddca7bd41bcea3fef2373657b530bc2e6962afff2d350a384f140506",
     "docs/itemized/figures/special-ops-lioness-201-cumulative-detail-btiha-itemized-by-bytes.svg": "5a6146d04c84b625f1457b866e5297f9f90af57a700d4ec8f71035c7d3f7d952",

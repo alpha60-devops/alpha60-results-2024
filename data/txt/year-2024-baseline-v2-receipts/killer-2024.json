@@ -72,9 +72,9 @@
       "sha256": "78e937644e38e6bc56aa212b0f3ebe87a61ae6fa18a1af0990ae3bae47fc57d4"
     }
   },
-  "coverage_sha256": "80d0f608c4f651a3130c581ce8fa85267528dbe8c4c8c1f4c3423f0acbd1f182",
+  "coverage_sha256": "23bbf306d0ccf9accfe55d4da58403753a259d5b31412204f66f930791951be0",
   "published_files": {
-    "docs/itemized/killer-2024-sample-cache-audit.md": "2843c152dae400de5bca17fcfbbd9a064e41e5ba05148403ccf4f154790248c6",
+    "docs/itemized/killer-2024-sample-cache-audit.md": "1cdafac0c1e33f10497a09ed982cfb3882b512b4c08986c6ffb22ae010df1370",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/killer-2024-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "b2fe52442d2feef74848e087b42402cefd5491e6a5bad675d76dd1dedb043fe3",
     "docs/itemized/figures/killer-2024-cumulative-detail-btiha-itemized-by-bytes.svg": "048a0c4376e965226d994da8b6b942c91f9cf09609ed84b2743247955ddfba9f",

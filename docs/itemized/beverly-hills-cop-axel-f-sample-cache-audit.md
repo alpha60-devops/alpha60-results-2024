@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T17:12:15Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/beverly-hills-cop-axel-f.xz`
 - Hour directories: 2491
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 2 (18 missing hours)
 - Missing days: 0

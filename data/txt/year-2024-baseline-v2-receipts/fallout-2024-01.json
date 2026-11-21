@@ -72,9 +72,9 @@
       "sha256": "8e5ae8c07d375bcf6e665ea5df7a088ecc09c1424978cd13345dc2540deb6c0a"
     }
   },
-  "coverage_sha256": "3995e47d355344d956b713c7524d7d3d125933bc351e77eada76f4c48fd51936",
+  "coverage_sha256": "d8c22055f6c7413de4e79b67d9d1290d315c2276619bc98e5aeaed936d31c7a0",
   "published_files": {
-    "docs/itemized/fallout-2024-01-sample-cache-audit.md": "4a989d6e60028e8c77afce27dba4cc9e537dbda19bfcaac8ab0aaacee9b2caad",
+    "docs/itemized/fallout-2024-01-sample-cache-audit.md": "6bba13cc14f054755aa078f180ace8c2e56c86a27f4c15c6c0647d8ca5e62334",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/fallout-2024-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "d34bbf94d458cebd1f5dc9c30e2b013331e6143f0609ab23e15b7e668370b8b4",
     "docs/itemized/figures/fallout-2024-01-cumulative-detail-btiha-itemized-by-bytes.svg": "1e162c748af2a71a4518e9dd52ce03193c7c1c9fc18808ffcbde73fb10ee616c",

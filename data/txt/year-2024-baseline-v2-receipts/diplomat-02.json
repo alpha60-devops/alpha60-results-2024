@@ -66,9 +66,9 @@
       "sha256": "87373d1b47ad854fdb1f8c2c5e733fb9c3b5ce502bf2b33347f49783f86eeadd"
     }
   },
-  "coverage_sha256": "6766300f362b42ecaa8ac493337df5a39a1269be3db996beda99728c039392f5",
+  "coverage_sha256": "988578eaa92ac0c3056daa21754b44cd9349e5631710fcbd443d53e389ebc27d",
   "published_files": {
-    "docs/itemized/diplomat-02-sample-cache-audit.md": "94c021f42d2ab1f30e9fa830d6145af813605ce618ebee127426718d968ac9a4",
+    "docs/itemized/diplomat-02-sample-cache-audit.md": "01177079f3e4173bb3686dd98c8c3cf72f4b9b0e17d23f942db3ba240c887d1d",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/diplomat-02-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "fe42ea92abe6d9c9aa10d240c6e18a007d54afc975cb9ae8efe93c28395c13bb",
     "docs/itemized/figures/diplomat-02-cumulative-detail-btiha-itemized-by-bytes.svg": "8351d8ecf80c3fb98c74aebf86a1fcedbd06a100c69d270136fa23747a764874",

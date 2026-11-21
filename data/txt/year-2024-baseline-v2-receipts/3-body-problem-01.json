@@ -66,9 +66,9 @@
       "sha256": "9346d21b0ac39f6fbe323d440b8fe0153b0f7fdbd8b0af5b699304179f97f4ac"
     }
   },
-  "coverage_sha256": "694964b941d97cb341d763b3d78584df9391cdc9d831f112c4efa1f0a55ee199",
+  "coverage_sha256": "bd9d062d65e3763d3a606fafa243b9e74b316ef068da83f4eeb32b240e26542d",
   "published_files": {
-    "docs/itemized/3-body-problem-01-sample-cache-audit.md": "c453b7a2ab447f6b6d92e1f57f606bb6d7575bd238b81f30ba9cdaf523fbf9c5",
+    "docs/itemized/3-body-problem-01-sample-cache-audit.md": "173ef308053ddfcb07dbc973364c1693d2c5372a77440d6316cd68ce0e205f6e",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/3-body-problem-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "f82a8755e942e8737f4ec5239314a50fc2bace5a8f5a29b82c396104e46286cb",
     "docs/itemized/figures/3-body-problem-01-cumulative-detail-btiha-itemized-by-bytes.svg": "53f97e6dd691bb090c4a7145b554340621dcfc6f7b9ca8ceb246213451cd4f9d",

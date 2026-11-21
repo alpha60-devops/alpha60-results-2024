@@ -72,9 +72,9 @@
       "sha256": "1ee89d715072c32d78d29791b0c5e9fc30f610942badf5b73fd9556a8538a078"
     }
   },
-  "coverage_sha256": "fa4ce00dec6644b79fb5c5c3ed4a4075c4763fa9fa82499cce70fda6711e61ac",
+  "coverage_sha256": "f42f9f31ac317e38a4484ecce5a3a513e0ae7181c172a5ab92fb01e0fdba9ef5",
   "published_files": {
-    "docs/itemized/mr-and-mrs-smith-2024-01-sample-cache-audit.md": "599e73f9557449efa4ca4c554bf5a2daf16acc928855c4eacc6371992b58aeed",
+    "docs/itemized/mr-and-mrs-smith-2024-01-sample-cache-audit.md": "a80e3c9b7449ba671113ef7e969e5ab49e742ec03af24b750653ef4562e45cc8",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/mr-and-mrs-smith-2024-01-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "bc8973ae409a6cecb73237424fb5a06883fadece9b3513b5623706576b4ee1e8",
     "docs/itemized/figures/mr-and-mrs-smith-2024-01-cumulative-detail-btiha-itemized-by-bytes.svg": "56253884e00548e1b758a3e286aa720e3d013f04dd15b68e9ddb5988da6af782",

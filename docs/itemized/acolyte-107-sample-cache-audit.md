@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T16:15:53Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/acolyte-107.xz/2024`
 - Hour directories: 4315
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 1 (47 missing hours)
 - Missing days: 1

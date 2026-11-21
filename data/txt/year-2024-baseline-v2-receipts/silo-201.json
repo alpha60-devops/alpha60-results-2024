@@ -72,9 +72,9 @@
       "sha256": "11132eeeda721a77c8c2db0efb94d7198dc4b32fdbb93fc80984c93661b0605b"
     }
   },
-  "coverage_sha256": "1db92d7ae85bdfb103e489087dd11bc87d7954cbe76c48721a7a0d54fa5de44a",
+  "coverage_sha256": "e83dbe45ac0c5c29089e38cbbe3e34c1f4456898493a25e518aeb96a87c51240",
   "published_files": {
-    "docs/itemized/silo-201-sample-cache-audit.md": "dbbbe8c5ea47f587efd2d790f6f009e6b4e51c3f35709407ca2a2151fd261e9e",
+    "docs/itemized/silo-201-sample-cache-audit.md": "44af7fdffe07c5799103cd2e70dc848189ca1e0d32c20175a9dbdf536360b8be",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/silo-201-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "33aa43e203c684ae85ecbc363a9f613a981ffca4919cd9958cd3c4d08e536e16",
     "docs/itemized/figures/silo-201-cumulative-detail-btiha-itemized-by-bytes.svg": "2a2b60c2a4d10c0348512e9495c8496201ddf736daf65f459d1f21823fcae022",

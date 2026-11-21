@@ -72,9 +72,9 @@
       "sha256": "d5bfd25c9999906b6e5b7459bf8caaff46e81e7c7a7384b35e5a98f675cf80c5"
     }
   },
-  "coverage_sha256": "caa7e4c54a298c936548abc656d0923aae4094a0f7ad10f604ed050597956a15",
+  "coverage_sha256": "3d44c550d5732e4428425d3bad8676ba001a785c325b1cbcf7c5219c8e0da168",
   "published_files": {
-    "docs/itemized/sugar-107-sample-cache-audit.md": "733997f14ab24a39a51c717610bcf314074ad734661897ffb85f25887e6255a7",
+    "docs/itemized/sugar-107-sample-cache-audit.md": "19ce53920b1618fbc1d67dc4dadaf87eb70d4b024e5626a787aa9dc3c52aa060",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/sugar-107-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "7646384d0f4b13d3a6b27bc85757d904cbd1c1b8757858483096f07a5fcf06d4",
     "docs/itemized/figures/sugar-107-cumulative-detail-btiha-itemized-by-bytes.svg": "0a3838c268f10159cb6f2332829830d8bd4ead906746a19230dce6cf8c68c948",

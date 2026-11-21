@@ -72,9 +72,9 @@
       "sha256": "c7654ff68e341b91e30c84a8346df8de31115785c20a0c77276a17dbdd4c3fdf"
     }
   },
-  "coverage_sha256": "b62ee66a40219f47961125e882faa2a6d25b66cf71b3ded2dfff1a844ef1d035",
+  "coverage_sha256": "36bdb4725903982c9270af9ee808a13f4f1583094715640ed5223a80c7a9523b",
   "published_files": {
-    "docs/itemized/house-of-the-dragon-201-sample-cache-audit.md": "801b06843061649ed13f4f8271ffcc65300884e7b691ce6c0bb16e09b6e4ae91",
+    "docs/itemized/house-of-the-dragon-201-sample-cache-audit.md": "a92931776817e38f8cfa25429e3e7dc46f7a77cb9d4d4aaaf2a2a14bca76e426",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/house-of-the-dragon-201-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "441468ad7e11b77b4a527d35813ba4df92a767dfd10eccfd418fc01dd6d44139",
     "docs/itemized/figures/house-of-the-dragon-201-cumulative-detail-btiha-itemized-by-bytes.svg": "9ed2a9a616c29686c578e3c27371286b863e37b9c5aca52d0b262dd193aeff7b",

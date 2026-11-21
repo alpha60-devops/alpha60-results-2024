@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T16:52:42Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/arcane-02.1.xz`
 - Hour directories: 4343
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 2 (8 missing hours)
 - Missing days: 0

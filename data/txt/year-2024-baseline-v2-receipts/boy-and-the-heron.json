@@ -66,9 +66,9 @@
       "sha256": "88a92b86526b311afe8701d3a916a136fe1aba484c3f4aabfed524da88cd670a"
     }
   },
-  "coverage_sha256": "2f7bb571c2fd54791adcb7aa2dcef1156f1df940c66a05570862e2c6cf1311f9",
+  "coverage_sha256": "e1103f5ea84688a08512a1c67198c65b304f87d741774e4ce1bcb95afb5ace9b",
   "published_files": {
-    "docs/itemized/boy-and-the-heron-sample-cache-audit.md": "fb092edaa449b6aa5297d803efaa30531457684928c4bcf1f01837b35a29a450",
+    "docs/itemized/boy-and-the-heron-sample-cache-audit.md": "cd3a7791562de6f126462aac9374ef7d34f63b41e67c3a9096baef8a22fef7d4",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/boy-and-the-heron-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "265f39bbb283237b6963090c0ea9f72074bfb0f0d74f0186d4de7f334a7ed717",
     "docs/itemized/figures/boy-and-the-heron-cumulative-detail-btiha-itemized-by-bytes.svg": "3d448a5098d8af58cbb753b9cdec1ebf9dc72380afda646cd80d5f98b0c69ad2",

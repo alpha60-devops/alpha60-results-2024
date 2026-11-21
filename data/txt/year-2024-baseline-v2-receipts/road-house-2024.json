@@ -72,9 +72,9 @@
       "sha256": "65fa5ca7270e67afc84345a105b1c92b77bfb624cb876d4e2d9126b137273a90"
     }
   },
-  "coverage_sha256": "549284869bd8c8678a272f9491a9cb0da41ce7a6c1d18d5fbc7c12de3bef7627",
+  "coverage_sha256": "555c6886ae9bb0053c3f2644dbaaf34843429bd5c83ca1c1b07b7cf69afe4a40",
   "published_files": {
-    "docs/itemized/road-house-2024-sample-cache-audit.md": "70f562ae278090fc394593f0396da23435ff584439d3cb4caa11e9abc39037e7",
+    "docs/itemized/road-house-2024-sample-cache-audit.md": "c40d85e94f6e5f3eda00261ab1fc6d76b7c1d4fe388f9c8542114f3fc0df2550",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/road-house-2024-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "3132686c13c2a31cb8d3c2df4fb73c87907a6ef0f1ae8a15602f3afe71a98960",
     "docs/itemized/figures/road-house-2024-cumulative-detail-btiha-itemized-by-bytes.svg": "e7d6d57efbe72e2297a6974082c696bbb0f2c11c28579e8386d4413a3bbc583f",

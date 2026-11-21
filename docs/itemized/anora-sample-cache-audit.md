@@ -29,7 +29,6 @@ description: "Cache coverage and visualization audit for one media object."
 - Generated: 2026-08-28T16:50:34Z
 - Sample archive directory: `/run/media/bkoz/gold/src/alpha60-samples-raw.gold/anora.xz`
 - Hour directories: 4334
-- Zero-length sample files: 0
 - Other unparsable sample files: 0
 - Hourly discontinuities: 3 (33 missing hours)
 - Missing days: 0

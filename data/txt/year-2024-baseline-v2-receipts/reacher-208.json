@@ -72,9 +72,9 @@
       "sha256": "9f588a64eac01b35a61b717ed3b1d5beca3ff5a84555409ff81749bec619bcfd"
     }
   },
-  "coverage_sha256": "6b5d94883395778608418600ced8889faf3d195b0300f45af6a0efab2b2737f8",
+  "coverage_sha256": "c574d8af11e81196448187679a3068745bac4e6e15ac217f458918c618af451a",
   "published_files": {
-    "docs/itemized/reacher-208-sample-cache-audit.md": "41b855c6d64482d16d5bad8e03378028367db471261833204f8a584093b3ab77",
+    "docs/itemized/reacher-208-sample-cache-audit.md": "1e10e4c52210a13344981fc3431a0466292c8d6c7ba057f45257312d8c3fdde3",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/reacher-208-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "a9e7d7c62af646a4cf2d5502cafd7be86742c911f61bdb2453d80b758e5fb4e5",
     "docs/itemized/figures/reacher-208-cumulative-detail-btiha-itemized-by-bytes.svg": "8da54a73f8b44475bb0dcf14a9a456ca091d596503dc83de2bb6733f4a4ae84c",

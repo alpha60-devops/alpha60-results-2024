@@ -66,9 +66,9 @@
       "sha256": "b6f8321f97d50d4a4369ce264f92d91413f9c1a9b212afcef45fbeecec3f2923"
     }
   },
-  "coverage_sha256": "2dbd2cd860ae4134d73911cda45875fa3cb2183665c3cda38b5aaa70bad52c23",
+  "coverage_sha256": "ea7722133eb33ad472ceadb31eb63dbaecb31db07b4fb1c5906938476de956a1",
   "published_files": {
-    "docs/itemized/anora-sample-cache-audit.md": "99db1dfa20f45fe6fcd885832b3c09d0ddaf6126ef3c9bdeaa38a82bb4589cbc",
+    "docs/itemized/anora-sample-cache-audit.md": "2c3bfd6ab1c28da3a99c05cde0b37484768a4971d01c815effc7d70d90dd4f48",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/anora-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "c160010009385099ae277f1841320eff0ad31cb09e2d5829dd6425289e08c9b1",
     "docs/itemized/figures/anora-cumulative-detail-btiha-itemized-by-bytes.svg": "acb218b4b92cf8c9addf6584f538ca9576ce485a44ddc9a82d8d12fa80b1ac44",

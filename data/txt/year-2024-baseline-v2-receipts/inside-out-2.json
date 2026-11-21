@@ -72,9 +72,9 @@
       "sha256": "d0df9b917d7bd945a68117dd871a69d3b51eb66ab88c5dc9eeb7210301fcf85c"
     }
   },
-  "coverage_sha256": "0f5c8a5f0ce23cf7fa54cfa53db3bda063e007725a62ca4a2c109de7ad41dc9a",
+  "coverage_sha256": "f1c0cd97a006b8153fc9f69458f7e296185af921d3ebf4ae0b6a000c2d7e739d",
   "published_files": {
-    "docs/itemized/inside-out-2-sample-cache-audit.md": "de3b91ac008a1829db1e4a0c22e113f13026665240cbe1add60b8fcc9b050320",
+    "docs/itemized/inside-out-2-sample-cache-audit.md": "f700c6647cfe7d59d3eacfb6428b085cbb0dd0fa884225daf2ccb4aa16664ac5",
     "resources/izzi-graph-hover-txt-polyline-red.js": "e1ea59f2bf76eea4f2d8a9380c478e6236d5680656d46fdee0b013af7482c827",
     "data/csv/bytes/inside-out-2-cumulative-detail.2024-btiha-itemized-by-bytes.csv": "f84e8708ddc29217f0895946b2d5362ecbc63dc9c0bb07855aed19836d23aac4",
     "docs/itemized/figures/inside-out-2-cumulative-detail-btiha-itemized-by-bytes.svg": "9e9d103efa9c35d83096c6e2e4cdc0205ab622d7194f808bd0872c7d86d2d619",
