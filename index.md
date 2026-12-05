@@ -23,6 +23,8 @@ These are results from sampling peer swarms associated with *media objects* bein
 
 
 ## 2024 Results
+
+{% include year-2024-annual-graph.html %}
 - 69 Media Objects
   - [3-body-problem-01](docs/itemized/3-body-problem-01-sample-cache-audit.md)
   - [acolyte-101](docs/itemized/acolyte-101-sample-cache-audit.md)

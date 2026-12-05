@@ -1,0 +1,534 @@
+{
+  "schema": "alpha60.results-annual-graph/1",
+  "year": 2024,
+  "source_revision": "fb7982858a8b33690779e6c64d51db633b3f8371",
+  "input_sha256": "86328f870959d3fdb2b0b68e7ef174a140644022fcfd9b5c39f8d19ae079b220",
+  "generator_sha256": {
+    "annual_results_graph.py": "8c38e7cff2c5c156366caf452c8e33ea283992cc8267bbf8731f747266d4aa83",
+    "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
+    "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
+    "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
+    "izzi-weekly-graph-hover.js": "ba50d7f921abc84ef9f66861edeac724153116464942cb04f6e1c12ca0935f53",
+    "src.js/izzi-graph-hover-txt-polyline-red-kusama.js": "775c777b4713023b2b779f12d807a31cab2b67be6186a2e811553caf78168dd9",
+    "resources.static/wasm/izzi-visualization.js": "ef5703e39429d3aa21813eb314259a38de239f3a1dae094484b697886b298397",
+    "resources.static/wasm/izzi-visualization.wasm": "01854e0a3e96566416030bafa854b3e40f9232dfcc1487ec02e0f6060e9aff6f"
+  },
+  "renderer": {
+    "library": "Izzi",
+    "default_layout": "izzi-standard",
+    "reference": "https://alpha60-devops.github.io/alpha60-results-animation/docs/disney_plus.html",
+    "interaction": "izzi-weekly-graph-hover.js",
+    "commit": "901470ca439687f396c0629da9a8e4414f353866",
+    "line_graph_header_sha256": "e55b47d3c51ff635cee5567deab6139f382ea89b9c8d3b06e527eb69e9fe5ca4",
+    "renderer_sha256": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
+    "wrapper_sha256": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
+    "interaction_sha256": "ba50d7f921abc84ef9f66861edeac724153116464942cb04f6e1c12ca0935f53",
+    "functions": [
+      "svg::make_line_graph",
+      "svg::make_line_graph_annotations",
+      "svg::transform_to_graph_points",
+      "svg::make_marker_instance"
+    ]
+  },
+  "period": "week",
+  "y_axis": {
+    "peak": 89621455,
+    "maximum": 95000000,
+    "ticks": [
+      20000000,
+      40000000,
+      60000000,
+      80000000
+    ]
+  },
+  "observations": 1098,
+  "coverage": {
+    "3-body-problem-01": {
+      "audit": "docs/itemized/3-body-problem-01-sample-cache-audit.html",
+      "title": "3 Body Problem",
+      "weeks": 27,
+      "first_week": 12,
+      "last_week": 38
+    },
+    "acolyte-101": {
+      "audit": "docs/itemized/acolyte-101-sample-cache-audit.html",
+      "title": "The Acolyte (acolyte-101)",
+      "weeks": 26,
+      "first_week": 23,
+      "last_week": 48
+    },
+    "acolyte-107": {
+      "audit": "docs/itemized/acolyte-107-sample-cache-audit.html",
+      "title": "The Acolyte (acolyte-107)",
+      "weeks": 25,
+      "first_week": 28,
+      "last_week": 52
+    },
+    "agatha-all-along-101": {
+      "audit": "docs/itemized/agatha-all-along-101-sample-cache-audit.html",
+      "title": "Agatha All Along (agatha-all-along-101)",
+      "weeks": 15,
+      "first_week": 38,
+      "last_week": 52
+    },
+    "agatha-all-along-107": {
+      "audit": "docs/itemized/agatha-all-along-107-sample-cache-audit.html",
+      "title": "Agatha All Along (agatha-all-along-107)",
+      "weeks": 10,
+      "first_week": 43,
+      "last_week": 52
+    },
+    "american-fiction": {
+      "audit": "docs/itemized/american-fiction-sample-cache-audit.html",
+      "title": "American Fiction",
+      "weeks": 15,
+      "first_week": 6,
+      "last_week": 20
+    },
+    "anora": {
+      "audit": "docs/itemized/anora-sample-cache-audit.html",
+      "title": "Anora",
+      "weeks": 2,
+      "first_week": 51,
+      "last_week": 52
+    },
+    "apprentice-2024": {
+      "audit": "docs/itemized/apprentice-2024-sample-cache-audit.html",
+      "title": "The Apprentice",
+      "weeks": 12,
+      "first_week": 42,
+      "last_week": 53
+    },
+    "arcane-02.1": {
+      "audit": "docs/itemized/arcane-02.1-sample-cache-audit.html",
+      "title": "Arcane (arcane-02.1)",
+      "weeks": 8,
+      "first_week": 45,
+      "last_week": 52
+    },
+    "arcane-02.2": {
+      "audit": "docs/itemized/arcane-02.2-sample-cache-audit.html",
+      "title": "Arcane (arcane-02.2)",
+      "weeks": 7,
+      "first_week": 46,
+      "last_week": 52
+    },
+    "arcane-02.3": {
+      "audit": "docs/itemized/arcane-02.3-sample-cache-audit.html",
+      "title": "Arcane (arcane-02.3)",
+      "weeks": 6,
+      "first_week": 47,
+      "last_week": 52
+    },
+    "avatar-the-last-airbender-2024-01": {
+      "audit": "docs/itemized/avatar-the-last-airbender-2024-01-sample-cache-audit.html",
+      "title": "Avatar: The Last Airbender",
+      "weeks": 26,
+      "first_week": 8,
+      "last_week": 33
+    },
+    "bad-monkey-109": {
+      "audit": "docs/itemized/bad-monkey-109-sample-cache-audit.html",
+      "title": "Bad Monkey 109",
+      "weeks": 13,
+      "first_week": 40,
+      "last_week": 52
+    },
+    "bear-03": {
+      "audit": "docs/itemized/bear-03-sample-cache-audit.html",
+      "title": "The Bear",
+      "weeks": 27,
+      "first_week": 26,
+      "last_week": 52
+    },
+    "beverly-hills-cop-axel-f": {
+      "audit": "docs/itemized/beverly-hills-cop-axel-f-sample-cache-audit.html",
+      "title": "Beverly Hills Cop: Axel F",
+      "weeks": 15,
+      "first_week": 27,
+      "last_week": 41
+    },
+    "blink-twice": {
+      "audit": "docs/itemized/blink-twice-sample-cache-audit.html",
+      "title": "Blink Twice",
+      "weeks": 15,
+      "first_week": 38,
+      "last_week": 52
+    },
+    "boy-and-the-heron": {
+      "audit": "docs/itemized/boy-and-the-heron-sample-cache-audit.html",
+      "title": "The Boy and the Heron",
+      "weeks": 27,
+      "first_week": 26,
+      "last_week": 52
+    },
+    "boys-401": {
+      "audit": "docs/itemized/boys-401-sample-cache-audit.html",
+      "title": "The Boys",
+      "weeks": 26,
+      "first_week": 24,
+      "last_week": 49
+    },
+    "brothers-sun-01": {
+      "audit": "docs/itemized/brothers-sun-01-sample-cache-audit.html",
+      "title": "The Brothers Sun",
+      "weeks": 16,
+      "first_week": 1,
+      "last_week": 16
+    },
+    "diplomat-02": {
+      "audit": "docs/itemized/diplomat-02-sample-cache-audit.html",
+      "title": "The Diplomat",
+      "weeks": 8,
+      "first_week": 44,
+      "last_week": 52
+    },
+    "dune-2024": {
+      "audit": "docs/itemized/dune-2024-sample-cache-audit.html",
+      "title": "Dune 2024: Part Two",
+      "weeks": 26,
+      "first_week": 14,
+      "last_week": 39
+    },
+    "echo-01": {
+      "audit": "docs/itemized/echo-01-sample-cache-audit.html",
+      "title": "Echo",
+      "weeks": 26,
+      "first_week": 2,
+      "last_week": 27
+    },
+    "emilia-perez": {
+      "audit": "docs/itemized/emilia-perez-sample-cache-audit.html",
+      "title": "Emilia Perez",
+      "weeks": 7,
+      "first_week": 46,
+      "last_week": 52
+    },
+    "fallout-2024-01": {
+      "audit": "docs/itemized/fallout-2024-01-sample-cache-audit.html",
+      "title": "Fallout",
+      "weeks": 26,
+      "first_week": 15,
+      "last_week": 40
+    },
+    "fantasmas-01": {
+      "audit": "docs/itemized/fantasmas-01-sample-cache-audit.html",
+      "title": "Fantasmas",
+      "weeks": 11,
+      "first_week": 23,
+      "last_week": 33
+    },
+    "fargo-510": {
+      "audit": "docs/itemized/fargo-510-sample-cache-audit.html",
+      "title": "Fargo",
+      "weeks": 10,
+      "first_week": 3,
+      "last_week": 12
+    },
+    "feud-02": {
+      "audit": "docs/itemized/feud-02-sample-cache-audit.html",
+      "title": "Feud",
+      "weeks": 16,
+      "first_week": 5,
+      "last_week": 20
+    },
+    "for-all-mankind-410": {
+      "audit": "docs/itemized/for-all-mankind-410-sample-cache-audit.html",
+      "title": "For All Mankind",
+      "weeks": 15,
+      "first_week": 2,
+      "last_week": 16
+    },
+    "godzilla-minus-one": {
+      "audit": "docs/itemized/godzilla-minus-one-sample-cache-audit.html",
+      "title": "Gojira -1.0",
+      "weeks": 26,
+      "first_week": 18,
+      "last_week": 43
+    },
+    "godzilla-x-kong-the-new-empire": {
+      "audit": "docs/itemized/godzilla-x-kong-the-new-empire-sample-cache-audit.html",
+      "title": "Godzilla x Kong: The New Empire",
+      "weeks": 26,
+      "first_week": 20,
+      "last_week": 45
+    },
+    "griselda-01": {
+      "audit": "docs/itemized/griselda-01-sample-cache-audit.html",
+      "title": "Griselda",
+      "weeks": 15,
+      "first_week": 4,
+      "last_week": 18
+    },
+    "hit-man": {
+      "audit": "docs/itemized/hit-man-sample-cache-audit.html",
+      "title": "Hit Man",
+      "weeks": 16,
+      "first_week": 23,
+      "last_week": 38
+    },
+    "hit-monkey-02": {
+      "audit": "docs/itemized/hit-monkey-02-sample-cache-audit.html",
+      "title": "Hit Monkey",
+      "weeks": 15,
+      "first_week": 29,
+      "last_week": 43
+    },
+    "house-of-the-dragon-201": {
+      "audit": "docs/itemized/house-of-the-dragon-201-sample-cache-audit.html",
+      "title": "House of the Dragon (house-of-the-dragon-201)",
+      "weeks": 26,
+      "first_week": 25,
+      "last_week": 50
+    },
+    "house-of-the-dragon-207": {
+      "audit": "docs/itemized/house-of-the-dragon-207-sample-cache-audit.html",
+      "title": "House of the Dragon (house-of-the-dragon-207)",
+      "weeks": 23,
+      "first_week": 31,
+      "last_week": 53
+    },
+    "inside-out-2": {
+      "audit": "docs/itemized/inside-out-2-sample-cache-audit.html",
+      "title": "Inside Out 2",
+      "weeks": 20,
+      "first_week": 34,
+      "last_week": 53
+    },
+    "interior-chinatown-01": {
+      "audit": "docs/itemized/interior-chinatown-01-sample-cache-audit.html",
+      "title": "Interior Chinatown",
+      "weeks": 7,
+      "first_week": 47,
+      "last_week": 53
+    },
+    "killer-2024": {
+      "audit": "docs/itemized/killer-2024-sample-cache-audit.html",
+      "title": "The Killer 2024",
+      "weeks": 17,
+      "first_week": 34,
+      "last_week": 50
+    },
+    "kingdom-of-the-planet-of-the-apes": {
+      "audit": "docs/itemized/kingdom-of-the-planet-of-the-apes-sample-cache-audit.html",
+      "title": "The Kingdom of the Planet of the Apes",
+      "weeks": 26,
+      "first_week": 28,
+      "last_week": 53
+    },
+    "laid-01": {
+      "audit": "docs/itemized/laid-01-sample-cache-audit.html",
+      "title": "Laid",
+      "weeks": 2,
+      "first_week": 51,
+      "last_week": 52
+    },
+    "madness-01": {
+      "audit": "docs/itemized/madness-01-sample-cache-audit.html",
+      "title": "The Madness",
+      "weeks": 5,
+      "first_week": 48,
+      "last_week": 52
+    },
+    "masters-of-the-air-101": {
+      "audit": "docs/itemized/masters-of-the-air-101-sample-cache-audit.html",
+      "title": "Masters of the Air (masters-of-the-air-101)",
+      "weeks": 26,
+      "first_week": 4,
+      "last_week": 29
+    },
+    "masters-of-the-air-108": {
+      "audit": "docs/itemized/masters-of-the-air-108-sample-cache-audit.html",
+      "title": "Masters of the Air (masters-of-the-air-108)",
+      "weeks": 17,
+      "first_week": 10,
+      "last_week": 26
+    },
+    "monarch-legacy-of-monsters-110": {
+      "audit": "docs/itemized/monarch-legacy-of-monsters-110-sample-cache-audit.html",
+      "title": "Monarch: Legacy of Monsters",
+      "weeks": 21,
+      "first_week": 2,
+      "last_week": 22
+    },
+    "monsieur-spade-01": {
+      "audit": "docs/itemized/monsieur-spade-01-sample-cache-audit.html",
+      "title": "Monsieur Spade",
+      "weeks": 15,
+      "first_week": 3,
+      "last_week": 17
+    },
+    "mr-and-mrs-smith-2024-01": {
+      "audit": "docs/itemized/mr-and-mrs-smith-2024-01-sample-cache-audit.html",
+      "title": "Mr. & Mrs. Smith",
+      "weeks": 17,
+      "first_week": 5,
+      "last_week": 21
+    },
+    "old-man-201": {
+      "audit": "docs/itemized/old-man-201-sample-cache-audit.html",
+      "title": "The Old Man",
+      "weeks": 14,
+      "first_week": 37,
+      "last_week": 51
+    },
+    "only-murders-in-the-building-401": {
+      "audit": "docs/itemized/only-murders-in-the-building-401-sample-cache-audit.html",
+      "title": "Only Murders In the Building (only-murders-in-the-building-401)",
+      "weeks": 19,
+      "first_week": 35,
+      "last_week": 53
+    },
+    "only-murders-in-the-building-409": {
+      "audit": "docs/itemized/only-murders-in-the-building-409-sample-cache-audit.html",
+      "title": "Only Murders In the Building (only-murders-in-the-building-409)",
+      "weeks": 10,
+      "first_week": 43,
+      "last_week": 52
+    },
+    "outer-range-02": {
+      "audit": "docs/itemized/outer-range-02-sample-cache-audit.html",
+      "title": "Outer Range",
+      "weeks": 15,
+      "first_week": 20,
+      "last_week": 34
+    },
+    "penguin-101": {
+      "audit": "docs/itemized/penguin-101-sample-cache-audit.html",
+      "title": "The Penguin (penguin-101)",
+      "weeks": 15,
+      "first_week": 38,
+      "last_week": 52
+    },
+    "penguin-107": {
+      "audit": "docs/itemized/penguin-107-sample-cache-audit.html",
+      "title": "The Penguin (penguin-107)",
+      "weeks": 9,
+      "first_week": 45,
+      "last_week": 53
+    },
+    "reacher-208": {
+      "audit": "docs/itemized/reacher-208-sample-cache-audit.html",
+      "title": "Reacher",
+      "weeks": 15,
+      "first_week": 3,
+      "last_week": 17
+    },
+    "rings-of-power-201": {
+      "audit": "docs/itemized/rings-of-power-201-sample-cache-audit.html",
+      "title": "Rings of Power (rings-of-power-201)",
+      "weeks": 18,
+      "first_week": 35,
+      "last_week": 52
+    },
+    "rings-of-power-207": {
+      "audit": "docs/itemized/rings-of-power-207-sample-cache-audit.html",
+      "title": "Rings of Power (rings-of-power-207)",
+      "weeks": 14,
+      "first_week": 40,
+      "last_week": 53
+    },
+    "road-house-2024": {
+      "audit": "docs/itemized/road-house-2024-sample-cache-audit.html",
+      "title": "Road House 2024",
+      "weeks": 26,
+      "first_week": 12,
+      "last_week": 37
+    },
+    "shogun-2024-101": {
+      "audit": "docs/itemized/shogun-2024-101-sample-cache-audit.html",
+      "title": "Shogun 2024 (shogun-2024-101)",
+      "weeks": 15,
+      "first_week": 9,
+      "last_week": 23
+    },
+    "shogun-2024-110": {
+      "audit": "docs/itemized/shogun-2024-110-sample-cache-audit.html",
+      "title": "Shogun 2024 (shogun-2024-110)",
+      "weeks": 16,
+      "first_week": 17,
+      "last_week": 32
+    },
+    "silo-201": {
+      "audit": "docs/itemized/silo-201-sample-cache-audit.html",
+      "title": "Silo",
+      "weeks": 7,
+      "first_week": 46,
+      "last_week": 52
+    },
+    "snowpiercer-401": {
+      "audit": "docs/itemized/snowpiercer-401-sample-cache-audit.html",
+      "title": "Snowpiercer",
+      "weeks": 15,
+      "first_week": 29,
+      "last_week": 43
+    },
+    "special-ops-lioness-201": {
+      "audit": "docs/itemized/special-ops-lioness-201-sample-cache-audit.html",
+      "title": "Special Ops Lioness",
+      "weeks": 10,
+      "first_week": 44,
+      "last_week": 53
+    },
+    "squid-game-02": {
+      "audit": "docs/itemized/squid-game-02-sample-cache-audit.html",
+      "title": "Squid Game",
+      "weeks": 1,
+      "first_week": 52,
+      "last_week": 52
+    },
+    "stormy": {
+      "audit": "docs/itemized/stormy-sample-cache-audit.html",
+      "title": "Stormy",
+      "weeks": 26,
+      "first_week": 12,
+      "last_week": 37
+    },
+    "sugar-107": {
+      "audit": "docs/itemized/sugar-107-sample-cache-audit.html",
+      "title": "Sugar",
+      "weeks": 15,
+      "first_week": 19,
+      "last_week": 33
+    },
+    "tokyo-vice-201": {
+      "audit": "docs/itemized/tokyo-vice-201-sample-cache-audit.html",
+      "title": "Tokyo Vice (tokyo-vice-201)",
+      "weeks": 17,
+      "first_week": 6,
+      "last_week": 22
+    },
+    "tokyo-vice-209": {
+      "audit": "docs/itemized/tokyo-vice-209-sample-cache-audit.html",
+      "title": "Tokyo Vice (tokyo-vice-209)",
+      "weeks": 15,
+      "first_week": 13,
+      "last_week": 27
+    },
+    "we-are-lady-parts-02": {
+      "audit": "docs/itemized/we-are-lady-parts-02-sample-cache-audit.html",
+      "title": "We Are Lady Parts",
+      "weeks": 10,
+      "first_week": 22,
+      "last_week": 31
+    },
+    "what-if-2021-03": {
+      "audit": "docs/itemized/what-if-2021-03-sample-cache-audit.html",
+      "title": "What if?",
+      "weeks": 2,
+      "first_week": 52,
+      "last_week": 53
+    },
+    "wild-robot": {
+      "audit": "docs/itemized/wild-robot-sample-cache-audit.html",
+      "title": "Wild Robot",
+      "weeks": 11,
+      "first_week": 42,
+      "last_week": 52
+    }
+  },
+  "reviewed_weekly_inputs": {
+    "acolyte-107": "data/json/annual-graph/acolyte-107-week.json",
+    "fantasmas-01": "data/json/annual-graph/fantasmas-01-week.json"
+  }
+}
