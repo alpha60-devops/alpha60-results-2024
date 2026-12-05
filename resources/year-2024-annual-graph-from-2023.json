@@ -1,0 +1,1589 @@
+{
+  "schema": "alpha60.annual-graph-continuation/1",
+  "year": 2024,
+  "source_year": 2023,
+  "source_revision": "27b0da2079f42c6a64926df29d64fce43a457a93",
+  "input_sha256": "7ea1a8dee5f28009c5feee66cdda28be4a6863c3c78d0cc8665354d140ad3310",
+  "week_fields": [
+    "week_of_year",
+    "sample_week",
+    "downloaders"
+  ],
+  "series": {
+    "ahsoka-101": {
+      "title": "Ahsoka (ahsoka-101)",
+      "audit": "docs/itemized/ahsoka-101-sample-cache-audit.md",
+      "weekly_product": "data/json/ahsoka-101-week.json",
+      "weekly_blob": "1d4af209e3f89b08f9bdd78e1a8e7f94ada869b2",
+      "weeks": [
+        [
+          1,
+          20,
+          18795434
+        ],
+        [
+          2,
+          21,
+          19823619
+        ],
+        [
+          3,
+          22,
+          20733622
+        ],
+        [
+          4,
+          23,
+          21606356
+        ],
+        [
+          5,
+          24,
+          22559151
+        ],
+        [
+          6,
+          25,
+          23533361
+        ],
+        [
+          7,
+          26,
+          24346849
+        ]
+      ]
+    },
+    "ahsoka-108": {
+      "title": "Ahsoka (ahsoka-108)",
+      "audit": "docs/itemized/ahsoka-108-sample-cache-audit.md",
+      "weekly_product": "data/json/ahsoka-108-week.json",
+      "weekly_blob": "3c415bb608300672bc6b870e6ab0a4c84362bf63",
+      "weeks": [
+        [
+          1,
+          14,
+          13357199
+        ],
+        [
+          2,
+          15,
+          14320285
+        ],
+        [
+          3,
+          16,
+          15274602
+        ],
+        [
+          4,
+          17,
+          16157828
+        ],
+        [
+          5,
+          18,
+          17058520
+        ],
+        [
+          6,
+          19,
+          17968850
+        ],
+        [
+          7,
+          20,
+          18805909
+        ],
+        [
+          8,
+          21,
+          19788598
+        ],
+        [
+          9,
+          22,
+          21090525
+        ],
+        [
+          10,
+          23,
+          22487982
+        ],
+        [
+          11,
+          24,
+          23883367
+        ],
+        [
+          12,
+          25,
+          25104752
+        ],
+        [
+          13,
+          26,
+          26053245
+        ]
+      ]
+    },
+    "archer-1401": {
+      "title": "Archer (archer-1401)",
+      "audit": "docs/itemized/archer-1401-sample-cache-audit.md",
+      "weekly_product": "data/json/archer-1401-week.json",
+      "weekly_blob": "54421ff02d2f3cc5cc74da7bd3e73b4b3ccf795f",
+      "weeks": [
+        [
+          1,
+          19,
+          4487561
+        ],
+        [
+          2,
+          20,
+          4774876
+        ],
+        [
+          3,
+          21,
+          5071020
+        ],
+        [
+          4,
+          22,
+          5346533
+        ],
+        [
+          5,
+          23,
+          5608736
+        ],
+        [
+          6,
+          24,
+          5878350
+        ],
+        [
+          7,
+          25,
+          6165239
+        ],
+        [
+          8,
+          26,
+          6457910
+        ]
+      ]
+    },
+    "archer-1408": {
+      "title": "Archer (archer-1408)",
+      "audit": "docs/itemized/archer-1408-sample-cache-audit.md",
+      "weekly_product": "data/json/archer-1408-week.json",
+      "weekly_blob": "b7cf7b41a746903f59c3626b6b4a78b8f2ec1485",
+      "weeks": [
+        [
+          1,
+          13,
+          2625572
+        ],
+        [
+          2,
+          14,
+          2948923
+        ],
+        [
+          3,
+          15,
+          3246393
+        ],
+        [
+          4,
+          16,
+          3548933
+        ],
+        [
+          5,
+          17,
+          3845106
+        ],
+        [
+          6,
+          18,
+          4109576
+        ],
+        [
+          7,
+          19,
+          4412189
+        ],
+        [
+          8,
+          20,
+          4725800
+        ],
+        [
+          9,
+          21,
+          5126265
+        ]
+      ]
+    },
+    "barbie": {
+      "title": "Barbie",
+      "audit": "docs/itemized/barbie-sample-cache-audit.md",
+      "weekly_product": "data/json/barbie-week.json",
+      "weekly_blob": "1ca05fba241b89734c0e38f1422d791818cba1f1",
+      "weeks": [
+        [
+          2,
+          19,
+          38236002
+        ],
+        [
+          3,
+          20,
+          40110746
+        ],
+        [
+          4,
+          21,
+          41864938
+        ],
+        [
+          5,
+          22,
+          43611337
+        ],
+        [
+          6,
+          23,
+          45329852
+        ],
+        [
+          7,
+          24,
+          47018758
+        ],
+        [
+          8,
+          25,
+          48863666
+        ],
+        [
+          9,
+          26,
+          50889964
+        ]
+      ]
+    },
+    "beacon-23-101": {
+      "title": "Beacon 23 (beacon-23-101)",
+      "audit": "docs/itemized/beacon-23-101-sample-cache-audit.md",
+      "weekly_product": "data/json/beacon-23-101-week.json",
+      "weekly_blob": "f7dcd0e330725b9d0b9b992a9ac8deb3156cc7fe",
+      "weeks": [
+        [
+          2,
+          9,
+          4738219
+        ],
+        [
+          3,
+          10,
+          5226151
+        ],
+        [
+          4,
+          11,
+          5655324
+        ],
+        [
+          5,
+          12,
+          6090142
+        ],
+        [
+          6,
+          13,
+          6563118
+        ],
+        [
+          7,
+          14,
+          6883391
+        ],
+        [
+          8,
+          15,
+          7405170
+        ]
+      ]
+    },
+    "beacon-23-108": {
+      "title": "Beacon 23 (beacon-23-108)",
+      "audit": "docs/itemized/beacon-23-108-sample-cache-audit.md",
+      "weekly_product": "data/json/beacon-23-108-week.json",
+      "weekly_blob": "b1520ef1a05d6990a84d58671d9650fc8502a787",
+      "weeks": [
+        [
+          2,
+          4,
+          1833048
+        ],
+        [
+          3,
+          5,
+          2323410
+        ],
+        [
+          4,
+          6,
+          2791923
+        ],
+        [
+          5,
+          7,
+          3302426
+        ],
+        [
+          6,
+          8,
+          3826549
+        ],
+        [
+          7,
+          9,
+          4195806
+        ],
+        [
+          8,
+          10,
+          4782231
+        ],
+        [
+          9,
+          11,
+          5413056
+        ],
+        [
+          10,
+          12,
+          6154952
+        ],
+        [
+          11,
+          13,
+          6961301
+        ],
+        [
+          12,
+          14,
+          7691643
+        ],
+        [
+          13,
+          15,
+          8270243
+        ]
+      ]
+    },
+    "blue-eye-samurai-01": {
+      "title": "Blue Eye Samurai",
+      "audit": "docs/itemized/blue-eye-samurai-01-sample-cache-audit.md",
+      "weekly_product": "data/json/blue-eye-samurai-01-week.json",
+      "weekly_blob": "80e3536342e112200a168c2bcadc8a74a469663b",
+      "weeks": [
+        [
+          1,
+          10,
+          4800356
+        ]
+      ]
+    },
+    "curse-01": {
+      "title": "The Curse",
+      "audit": "docs/itemized/curse-01-sample-cache-audit.md",
+      "weekly_product": "data/json/curse-01-week.json",
+      "weekly_blob": "74dd92691e0d8341bdce14aad7ac7c1dc5b4a83d",
+      "weeks": [
+        [
+          1,
+          9,
+          4972663
+        ],
+        [
+          2,
+          10,
+          6098298
+        ],
+        [
+          3,
+          11,
+          7115518
+        ],
+        [
+          4,
+          12,
+          8167211
+        ],
+        [
+          5,
+          13,
+          9201876
+        ],
+        [
+          6,
+          14,
+          10233485
+        ],
+        [
+          7,
+          15,
+          11389247
+        ]
+      ]
+    },
+    "fargo-501": {
+      "title": "Fargo",
+      "audit": "docs/itemized/fargo-501-sample-cache-audit.md",
+      "weekly_product": "data/json/fargo-501-week.json",
+      "weekly_blob": "8f222efb02d68d125f6a692006b68dde89df0d7f",
+      "weeks": [
+        [
+          1,
+          7,
+          5318549
+        ],
+        [
+          2,
+          8,
+          6103401
+        ],
+        [
+          3,
+          9,
+          6873297
+        ],
+        [
+          4,
+          10,
+          7593857
+        ],
+        [
+          5,
+          11,
+          8300705
+        ],
+        [
+          6,
+          12,
+          8969471
+        ],
+        [
+          7,
+          13,
+          9551042
+        ],
+        [
+          8,
+          14,
+          10204961
+        ],
+        [
+          9,
+          15,
+          11076786
+        ]
+      ]
+    },
+    "for-all-mankind-401": {
+      "title": "For All Mankind",
+      "audit": "docs/itemized/for-all-mankind-401-sample-cache-audit.md",
+      "weekly_product": "data/json/for-all-mankind-401-week.json",
+      "weekly_blob": "fc426d1f85c7eeef44910e1a4281dcb795eec974",
+      "weeks": [
+        [
+          1,
+          9,
+          4676982
+        ],
+        [
+          2,
+          10,
+          5277241
+        ],
+        [
+          3,
+          11,
+          5774122
+        ],
+        [
+          4,
+          12,
+          6287855
+        ],
+        [
+          5,
+          13,
+          6827247
+        ],
+        [
+          6,
+          14,
+          7388900
+        ],
+        [
+          7,
+          15,
+          7938124
+        ],
+        [
+          8,
+          16,
+          8533458
+        ],
+        [
+          9,
+          17,
+          9325718
+        ],
+        [
+          10,
+          18,
+          10157078
+        ],
+        [
+          11,
+          19,
+          10927325
+        ],
+        [
+          12,
+          20,
+          11684475
+        ],
+        [
+          13,
+          21,
+          12208952
+        ],
+        [
+          14,
+          22,
+          12767560
+        ],
+        [
+          15,
+          23,
+          13383569
+        ],
+        [
+          16,
+          24,
+          14021962
+        ],
+        [
+          17,
+          25,
+          14738326
+        ],
+        [
+          18,
+          26,
+          15487931
+        ]
+      ]
+    },
+    "gen-v-101": {
+      "title": "Gen V (gen-v-101)",
+      "audit": "docs/itemized/gen-v-101-sample-cache-audit.md",
+      "weekly_product": "data/json/gen-v-101-week.json",
+      "weekly_blob": "92d7ef09628bcdd797ddf307747636be5f2bf8b6",
+      "weeks": [
+        [
+          1,
+          15,
+          15865247
+        ],
+        [
+          2,
+          16,
+          16825964
+        ],
+        [
+          3,
+          17,
+          17636196
+        ],
+        [
+          4,
+          18,
+          18521892
+        ],
+        [
+          5,
+          19,
+          19457406
+        ],
+        [
+          6,
+          20,
+          20321451
+        ],
+        [
+          7,
+          21,
+          21222877
+        ],
+        [
+          8,
+          22,
+          22269040
+        ],
+        [
+          9,
+          23,
+          23655756
+        ],
+        [
+          10,
+          24,
+          25152737
+        ],
+        [
+          11,
+          25,
+          26591437
+        ],
+        [
+          12,
+          26,
+          27868031
+        ]
+      ]
+    },
+    "gen-v-108": {
+      "title": "Gen V (gen-v-108)",
+      "audit": "docs/itemized/gen-v-108-sample-cache-audit.md",
+      "weekly_product": "data/json/gen-v-108-week.json",
+      "weekly_blob": "eb2b83c019a3b5e611997f571ce81525442084e5",
+      "weeks": [
+        [
+          1,
+          10,
+          8975932
+        ],
+        [
+          2,
+          11,
+          9796185
+        ],
+        [
+          3,
+          12,
+          10495840
+        ],
+        [
+          4,
+          13,
+          11214423
+        ],
+        [
+          5,
+          14,
+          11932997
+        ],
+        [
+          6,
+          15,
+          12618287
+        ],
+        [
+          7,
+          16,
+          13268918
+        ],
+        [
+          8,
+          17,
+          14091595
+        ],
+        [
+          9,
+          18,
+          15195700
+        ],
+        [
+          10,
+          19,
+          16405790
+        ],
+        [
+          11,
+          20,
+          17537708
+        ],
+        [
+          12,
+          21,
+          18572567
+        ],
+        [
+          13,
+          22,
+          19292704
+        ],
+        [
+          14,
+          23,
+          20027624
+        ],
+        [
+          15,
+          24,
+          20866056
+        ],
+        [
+          16,
+          25,
+          21730596
+        ],
+        [
+          17,
+          26,
+          22728090
+        ]
+      ]
+    },
+    "invincible-201": {
+      "title": "Invincible",
+      "audit": "docs/itemized/invincible-201-sample-cache-audit.md",
+      "weekly_product": "data/json/invincible-201-week.json",
+      "weekly_blob": "6c3c44b03bd4149938508dd68471528a3e07d044",
+      "weeks": [
+        [
+          1,
+          10,
+          5725638
+        ]
+      ]
+    },
+    "loki-201": {
+      "title": "Loki (loki-201)",
+      "audit": "docs/itemized/loki-201-sample-cache-audit.md",
+      "weekly_product": "data/json/loki-201-week.json",
+      "weekly_blob": "1cd67de2f6b7f130d50d20a964b6d2528e8a638a",
+      "weeks": [
+        [
+          1,
+          14,
+          13664484
+        ],
+        [
+          2,
+          15,
+          14547009
+        ],
+        [
+          3,
+          16,
+          15380371
+        ],
+        [
+          4,
+          17,
+          16208643
+        ],
+        [
+          5,
+          18,
+          17056404
+        ],
+        [
+          6,
+          19,
+          17814848
+        ],
+        [
+          7,
+          20,
+          18606318
+        ],
+        [
+          8,
+          21,
+          19551913
+        ],
+        [
+          9,
+          22,
+          20803538
+        ],
+        [
+          10,
+          23,
+          22197094
+        ],
+        [
+          11,
+          24,
+          23495753
+        ],
+        [
+          12,
+          25,
+          24609285
+        ],
+        [
+          13,
+          26,
+          25447610
+        ]
+      ]
+    },
+    "loki-206": {
+      "title": "Loki (loki-206)",
+      "audit": "docs/itemized/loki-206-sample-cache-audit.md",
+      "weekly_product": "data/json/loki-206-week.json",
+      "weekly_blob": "1aaebd25e67dc4618bc8b32bf047cb6184e6600e",
+      "weeks": [
+        [
+          1,
+          9,
+          10162574
+        ],
+        [
+          2,
+          10,
+          11111472
+        ],
+        [
+          3,
+          11,
+          11983238
+        ],
+        [
+          4,
+          12,
+          12893103
+        ],
+        [
+          5,
+          13,
+          13827962
+        ],
+        [
+          6,
+          14,
+          14719259
+        ],
+        [
+          7,
+          15,
+          15735260
+        ],
+        [
+          8,
+          16,
+          16716750
+        ],
+        [
+          9,
+          17,
+          18037493
+        ],
+        [
+          10,
+          18,
+          19425561
+        ],
+        [
+          11,
+          19,
+          20785799
+        ],
+        [
+          12,
+          20,
+          21966824
+        ],
+        [
+          13,
+          21,
+          22790595
+        ],
+        [
+          14,
+          22,
+          23677948
+        ],
+        [
+          15,
+          23,
+          24693661
+        ],
+        [
+          16,
+          24,
+          25730161
+        ],
+        [
+          17,
+          25,
+          26928684
+        ],
+        [
+          18,
+          26,
+          28164089
+        ]
+      ]
+    },
+    "lupin-03": {
+      "title": "Lupin",
+      "audit": "docs/itemized/lupin-03-sample-cache-audit.md",
+      "weekly_product": "data/json/lupin-03-week.json",
+      "weekly_blob": "2cee1f5ea9f268ff07395e45efd327c7781fc2f3",
+      "weeks": [
+        [
+          1,
+          14,
+          11413486
+        ],
+        [
+          2,
+          15,
+          12278939
+        ]
+      ]
+    },
+    "monarch-legacy-of-monsters-101": {
+      "title": "Monarch: Legacy of Monsters",
+      "audit": "docs/itemized/monarch-legacy-of-monsters-101-sample-cache-audit.md",
+      "weekly_product": "data/json/monarch-legacy-of-monsters-101-week.json",
+      "weekly_blob": "e48a1c2afa0643564d21e301df294621b536debe",
+      "weeks": [
+        [
+          1,
+          8,
+          8614997
+        ],
+        [
+          2,
+          9,
+          9533367
+        ],
+        [
+          3,
+          10,
+          10280172
+        ],
+        [
+          4,
+          11,
+          11001057
+        ],
+        [
+          5,
+          12,
+          11649037
+        ],
+        [
+          6,
+          13,
+          12351973
+        ],
+        [
+          7,
+          14,
+          13123597
+        ],
+        [
+          8,
+          15,
+          13910027
+        ],
+        [
+          9,
+          16,
+          15009207
+        ],
+        [
+          10,
+          17,
+          16149726
+        ],
+        [
+          11,
+          18,
+          17227140
+        ],
+        [
+          12,
+          19,
+          18195055
+        ],
+        [
+          13,
+          20,
+          18900617
+        ],
+        [
+          14,
+          21,
+          19656573
+        ],
+        [
+          15,
+          22,
+          20463036
+        ],
+        [
+          16,
+          23,
+          21276317
+        ],
+        [
+          17,
+          24,
+          22181231
+        ],
+        [
+          18,
+          25,
+          23124683
+        ],
+        [
+          19,
+          26,
+          24116316
+        ],
+        [
+          20,
+          27,
+          24273351
+        ]
+      ]
+    },
+    "murder-at-the-end-of-the-world-101": {
+      "title": "A Murder at the End of the World (murder-at-the-end-of-the-world-101)",
+      "audit": "docs/itemized/murder-at-the-end-of-the-world-101-sample-cache-audit.md",
+      "weekly_product": "data/json/murder-at-the-end-of-the-world-101-week.json",
+      "weekly_blob": "5b963247d034de6cf8c4ccb45856aee400cef95a",
+      "weeks": [
+        [
+          1,
+          8,
+          3758357
+        ],
+        [
+          2,
+          9,
+          4150878
+        ],
+        [
+          3,
+          10,
+          4508632
+        ],
+        [
+          4,
+          11,
+          4854316
+        ],
+        [
+          5,
+          12,
+          5173612
+        ],
+        [
+          6,
+          13,
+          5558158
+        ],
+        [
+          7,
+          14,
+          5929331
+        ],
+        [
+          8,
+          15,
+          6344598
+        ],
+        [
+          9,
+          16,
+          6864486
+        ]
+      ]
+    },
+    "murder-at-the-end-of-the-world-107": {
+      "title": "A Murder at the End of the World (murder-at-the-end-of-the-world-107)",
+      "audit": "docs/itemized/murder-at-the-end-of-the-world-107-sample-cache-audit.md",
+      "weekly_product": "data/json/murder-at-the-end-of-the-world-107-week.json",
+      "weekly_blob": "e33d5cfe1b131186f48b4d9e605c90c4585a5721",
+      "weeks": [
+        [
+          1,
+          3,
+          921990
+        ],
+        [
+          2,
+          4,
+          1301146
+        ],
+        [
+          3,
+          5,
+          1661574
+        ],
+        [
+          4,
+          6,
+          2007506
+        ],
+        [
+          5,
+          7,
+          2339554
+        ],
+        [
+          6,
+          8,
+          2654358
+        ],
+        [
+          7,
+          9,
+          3004005
+        ],
+        [
+          8,
+          10,
+          3393733
+        ],
+        [
+          9,
+          11,
+          3870073
+        ],
+        [
+          10,
+          12,
+          4388377
+        ],
+        [
+          11,
+          13,
+          4891632
+        ],
+        [
+          12,
+          14,
+          5369189
+        ],
+        [
+          13,
+          15,
+          5750939
+        ],
+        [
+          14,
+          16,
+          6067921
+        ]
+      ]
+    },
+    "no-more-bets": {
+      "title": "No More Bets",
+      "audit": "docs/itemized/no-more-bets-sample-cache-audit.md",
+      "weekly_product": "data/json/no-more-bets-week.json",
+      "weekly_blob": "6745e3ce7856858d436aa10c11db6ebcd7cfdff7",
+      "weeks": [
+        [
+          1,
+          16,
+          134159
+        ],
+        [
+          2,
+          17,
+          153690
+        ],
+        [
+          3,
+          18,
+          170235
+        ],
+        [
+          4,
+          19,
+          190963
+        ],
+        [
+          5,
+          20,
+          213226
+        ],
+        [
+          6,
+          21,
+          263097
+        ],
+        [
+          7,
+          22,
+          315481
+        ],
+        [
+          8,
+          23,
+          392381
+        ],
+        [
+          9,
+          24,
+          473674
+        ],
+        [
+          10,
+          25,
+          557047
+        ],
+        [
+          11,
+          26,
+          665442
+        ],
+        [
+          12,
+          27,
+          747556
+        ],
+        [
+          13,
+          28,
+          825882
+        ],
+        [
+          14,
+          29,
+          902647
+        ],
+        [
+          15,
+          30,
+          975773
+        ],
+        [
+          16,
+          31,
+          1070640
+        ],
+        [
+          17,
+          32,
+          1148708
+        ],
+        [
+          18,
+          33,
+          1248722
+        ],
+        [
+          19,
+          34,
+          1363926
+        ],
+        [
+          20,
+          35,
+          1395902
+        ]
+      ]
+    },
+    "oppenheimer": {
+      "title": "Oppenheimer",
+      "audit": "docs/itemized/oppenheimer-sample-cache-audit.md",
+      "weekly_product": "data/json/oppenheimer-week.json",
+      "weekly_blob": "8b4aa58949bac5daad448837876427037797975a",
+      "weeks": [
+        [
+          1,
+          9,
+          25412659
+        ],
+        [
+          2,
+          10,
+          28079128
+        ],
+        [
+          3,
+          11,
+          30445326
+        ],
+        [
+          4,
+          12,
+          32771426
+        ],
+        [
+          5,
+          13,
+          35158996
+        ],
+        [
+          6,
+          14,
+          37155713
+        ],
+        [
+          7,
+          15,
+          39459153
+        ],
+        [
+          8,
+          16,
+          42076328
+        ],
+        [
+          9,
+          17,
+          45319872
+        ],
+        [
+          10,
+          18,
+          49034339
+        ],
+        [
+          11,
+          19,
+          52295709
+        ],
+        [
+          12,
+          20,
+          55184812
+        ],
+        [
+          13,
+          21,
+          57356667
+        ],
+        [
+          14,
+          22,
+          59638066
+        ],
+        [
+          15,
+          23,
+          62109995
+        ],
+        [
+          16,
+          24,
+          64487842
+        ],
+        [
+          17,
+          25,
+          67031020
+        ],
+        [
+          18,
+          26,
+          69701454
+        ]
+      ]
+    },
+    "reacher-201": {
+      "title": "Reacher",
+      "audit": "docs/itemized/reacher-201-sample-cache-audit.md",
+      "weekly_product": "data/json/reacher-201-week.json",
+      "weekly_blob": "354112de48b5457abe22e22a8c0c0d36719fd8b5",
+      "weeks": [
+        [
+          1,
+          4,
+          6858509
+        ],
+        [
+          2,
+          5,
+          8167441
+        ],
+        [
+          3,
+          6,
+          9257404
+        ],
+        [
+          4,
+          7,
+          10231966
+        ],
+        [
+          5,
+          8,
+          11187496
+        ],
+        [
+          6,
+          9,
+          12112237
+        ],
+        [
+          7,
+          10,
+          13078864
+        ],
+        [
+          8,
+          11,
+          14078350
+        ],
+        [
+          9,
+          12,
+          15404853
+        ],
+        [
+          10,
+          13,
+          16756342
+        ],
+        [
+          11,
+          14,
+          18137665
+        ],
+        [
+          12,
+          15,
+          19337092
+        ],
+        [
+          13,
+          16,
+          20137264
+        ],
+        [
+          14,
+          17,
+          21034466
+        ],
+        [
+          15,
+          18,
+          22004430
+        ],
+        [
+          16,
+          19,
+          22952424
+        ],
+        [
+          17,
+          20,
+          24031910
+        ],
+        [
+          18,
+          21,
+          25150975
+        ],
+        [
+          19,
+          22,
+          26323187
+        ],
+        [
+          20,
+          23,
+          27526330
+        ],
+        [
+          21,
+          24,
+          28781644
+        ],
+        [
+          22,
+          25,
+          29980761
+        ],
+        [
+          23,
+          26,
+          31020114
+        ]
+      ]
+    },
+    "spider-man-across-the-spider-verse": {
+      "title": "Spider Man Across The Spider Verse",
+      "audit": "docs/itemized/spider-man-across-the-spider-verse-sample-cache-audit.md",
+      "weekly_product": "data/json/spider-man-across-the-spider-verse-week.json",
+      "weekly_blob": "172839b47fd906f05b5f8c86b8d75d1412162fa3",
+      "weeks": [
+        [
+          1,
+          22,
+          31414324
+        ],
+        [
+          2,
+          23,
+          32891378
+        ],
+        [
+          3,
+          24,
+          34318658
+        ],
+        [
+          4,
+          25,
+          35713367
+        ],
+        [
+          5,
+          26,
+          37134891
+        ],
+        [
+          6,
+          27,
+          37342322
+        ]
+      ]
+    },
+    "witcher-03.2": {
+      "title": "Witcher (witcher-03.2)",
+      "audit": "docs/itemized/witcher-03.2-sample-cache-audit.md",
+      "weekly_product": "data/json/witcher-03.2-week.json",
+      "weekly_blob": "5d4d570a03adc754ebd95dceec3472dbe64fa117",
+      "weeks": [
+        [
+          1,
+          24,
+          20233754
+        ],
+        [
+          2,
+          25,
+          21497651
+        ],
+        [
+          3,
+          26,
+          22617389
+        ]
+      ]
+    }
+  }
+}

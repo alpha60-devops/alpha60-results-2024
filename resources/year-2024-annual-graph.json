@@ -1,10 +1,10 @@
 {
   "schema": "alpha60.results-annual-graph/1",
   "year": 2024,
-  "source_revision": "fb7982858a8b33690779e6c64d51db633b3f8371",
-  "input_sha256": "86328f870959d3fdb2b0b68e7ef174a140644022fcfd9b5c39f8d19ae079b220",
+  "source_revision": "650dfc518492cdab519a8344cc05849b24842c57",
+  "input_sha256": "2571b268f456786c7204e7b7f5ba2df783ab01b2b5969427a2880bbf9e24c714",
   "generator_sha256": {
-    "annual_results_graph.py": "0c1b0be8659eda7fceea29e874837b787450e73d7eccec21a7828ad768d431dd",
+    "annual_results_graph.py": "1b81f19dea87695ead8505018a1bd4b1ba4448bad286d31a200fef52d4c62454",
     "annual-results-graph.css": "59cbd0ba33e69c837dcb195687e07ba02179141d1a1b0a6cdef1f864a34cd410",
     "izzi-weekly-graphs.cc": "76961484afed099c8a000b5ace64216c379e751d6a57b540566ba4a5f6ab433c",
     "izzi_weekly_graphs.py": "4030c1ee49453db8084345055443e2f3004bea2f6cf6ce7a5400b969da5e9a73",
@@ -41,7 +41,7 @@
       80000000
     ]
   },
-  "observations": 1098,
+  "observations": 1373,
   "coverage": {
     "3-body-problem-01": {
       "audit": "docs/itemized/3-body-problem-01-sample-cache-audit.html",
@@ -525,10 +525,201 @@
       "weeks": 11,
       "first_week": 42,
       "last_week": 52
+    },
+    "ahsoka-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-101-sample-cache-audit.html",
+      "title": "Ahsoka (ahsoka-101)",
+      "weeks": 7,
+      "first_week": 1,
+      "last_week": 7
+    },
+    "ahsoka-108": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/ahsoka-108-sample-cache-audit.html",
+      "title": "Ahsoka (ahsoka-108)",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    },
+    "archer-1401": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/archer-1401-sample-cache-audit.html",
+      "title": "Archer (archer-1401)",
+      "weeks": 8,
+      "first_week": 1,
+      "last_week": 8
+    },
+    "archer-1408": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/archer-1408-sample-cache-audit.html",
+      "title": "Archer (archer-1408)",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    },
+    "barbie": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/barbie-sample-cache-audit.html",
+      "title": "Barbie",
+      "weeks": 8,
+      "first_week": 2,
+      "last_week": 9
+    },
+    "beacon-23-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/beacon-23-101-sample-cache-audit.html",
+      "title": "Beacon 23 (beacon-23-101)",
+      "weeks": 7,
+      "first_week": 2,
+      "last_week": 8
+    },
+    "beacon-23-108": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/beacon-23-108-sample-cache-audit.html",
+      "title": "Beacon 23 (beacon-23-108)",
+      "weeks": 12,
+      "first_week": 2,
+      "last_week": 13
+    },
+    "blue-eye-samurai-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/blue-eye-samurai-01-sample-cache-audit.html",
+      "title": "Blue Eye Samurai",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    },
+    "curse-01": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/curse-01-sample-cache-audit.html",
+      "title": "The Curse",
+      "weeks": 7,
+      "first_week": 1,
+      "last_week": 7
+    },
+    "fargo-501": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/fargo-501-sample-cache-audit.html",
+      "title": "Fargo",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    },
+    "for-all-mankind-401": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/for-all-mankind-401-sample-cache-audit.html",
+      "title": "For All Mankind",
+      "weeks": 18,
+      "first_week": 1,
+      "last_week": 18
+    },
+    "gen-v-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/gen-v-101-sample-cache-audit.html",
+      "title": "Gen V (gen-v-101)",
+      "weeks": 12,
+      "first_week": 1,
+      "last_week": 12
+    },
+    "gen-v-108": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/gen-v-108-sample-cache-audit.html",
+      "title": "Gen V (gen-v-108)",
+      "weeks": 17,
+      "first_week": 1,
+      "last_week": 17
+    },
+    "invincible-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/invincible-201-sample-cache-audit.html",
+      "title": "Invincible",
+      "weeks": 1,
+      "first_week": 1,
+      "last_week": 1
+    },
+    "loki-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/loki-201-sample-cache-audit.html",
+      "title": "Loki (loki-201)",
+      "weeks": 13,
+      "first_week": 1,
+      "last_week": 13
+    },
+    "loki-206": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/loki-206-sample-cache-audit.html",
+      "title": "Loki (loki-206)",
+      "weeks": 18,
+      "first_week": 1,
+      "last_week": 18
+    },
+    "lupin-03": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/lupin-03-sample-cache-audit.html",
+      "title": "Lupin",
+      "weeks": 2,
+      "first_week": 1,
+      "last_week": 2
+    },
+    "monarch-legacy-of-monsters-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/monarch-legacy-of-monsters-101-sample-cache-audit.html",
+      "title": "Monarch: Legacy of Monsters",
+      "weeks": 20,
+      "first_week": 1,
+      "last_week": 20
+    },
+    "murder-at-the-end-of-the-world-101": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/murder-at-the-end-of-the-world-101-sample-cache-audit.html",
+      "title": "A Murder at the End of the World (murder-at-the-end-of-the-world-101)",
+      "weeks": 9,
+      "first_week": 1,
+      "last_week": 9
+    },
+    "murder-at-the-end-of-the-world-107": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/murder-at-the-end-of-the-world-107-sample-cache-audit.html",
+      "title": "A Murder at the End of the World (murder-at-the-end-of-the-world-107)",
+      "weeks": 14,
+      "first_week": 1,
+      "last_week": 14
+    },
+    "no-more-bets": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/no-more-bets-sample-cache-audit.html",
+      "title": "No More Bets",
+      "weeks": 20,
+      "first_week": 1,
+      "last_week": 20
+    },
+    "oppenheimer": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/oppenheimer-sample-cache-audit.html",
+      "title": "Oppenheimer",
+      "weeks": 18,
+      "first_week": 1,
+      "last_week": 18
+    },
+    "reacher-201": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/reacher-201-sample-cache-audit.html",
+      "title": "Reacher",
+      "weeks": 23,
+      "first_week": 1,
+      "last_week": 23
+    },
+    "spider-man-across-the-spider-verse": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/spider-man-across-the-spider-verse-sample-cache-audit.html",
+      "title": "Spider Man Across The Spider Verse",
+      "weeks": 6,
+      "first_week": 1,
+      "last_week": 6
+    },
+    "witcher-03.2": {
+      "audit": "https://alpha60-devops.github.io/alpha60-results-2023/docs/itemized/witcher-03.2-sample-cache-audit.html",
+      "title": "Witcher (witcher-03.2)",
+      "weeks": 3,
+      "first_week": 1,
+      "last_week": 3
     }
   },
   "reviewed_weekly_inputs": {
     "acolyte-107": "data/json/annual-graph/acolyte-107-week.json",
     "fantasmas-01": "data/json/annual-graph/fantasmas-01-week.json"
+  },
+  "sources": {
+    "2024": {
+      "revision": "650dfc518492cdab519a8344cc05849b24842c57",
+      "input_sha256": "86328f870959d3fdb2b0b68e7ef174a140644022fcfd9b5c39f8d19ae079b220",
+      "series": 69,
+      "observations": 1098
+    },
+    "2023": {
+      "revision": "27b0da2079f42c6a64926df29d64fce43a457a93",
+      "input_sha256": "7ea1a8dee5f28009c5feee66cdda28be4a6863c3c78d0cc8665354d140ad3310",
+      "snapshot": "resources/year-2024-annual-graph-from-2023.json",
+      "snapshot_sha256": "30e3ef2f580108941eff32b7360d18ffea5c0bf152dd0abf574eb67ff39b5bdc",
+      "series": 25,
+      "observations": 275
+    }
   }
 }
