@@ -1,0 +1,126 @@
+{
+  "collection_key": "acolyte-107",
+  "source_collection_key": "acolyte-107-2024",
+  "sample_duration": "2024-07-10-to-2025-01-07",
+  "replaces_week_blob": "14ed02459f5d8561fd8d590b899defe8c1c8264a",
+  "sources": {
+    "weekly_totals": {
+      "repository": "bdekoz/alpha60-results",
+      "revision": "c767c240e94acc2207612f45b2b8c81576018332",
+      "path": "data.v2/acolyte-107-2024-week.json",
+      "sha256": "3ec0f4a8b1c416639baadb49a08585c8bbd8969ca6e80aa21ca2cca3fe4089c1"
+    },
+    "sampling_period": {
+      "repository": "bdekoz/alpha60-results",
+      "revision": "c767c240e94acc2207612f45b2b8c81576018332",
+      "path": "data.v2/acolyte-107-2024-cumulative.json",
+      "sha256": "60ee99c21beabdce1ce3211ab873f447c0689c93d69d48863940b5c62118187a"
+    }
+  },
+  "collection_week": [
+    {
+      "number": "week-00001",
+      "udownloaders_total": 855393
+    },
+    {
+      "number": "week-00002",
+      "udownloaders_total": 2869558
+    },
+    {
+      "number": "week-00003",
+      "udownloaders_total": 4876673
+    },
+    {
+      "number": "week-00004",
+      "udownloaders_total": 6950606
+    },
+    {
+      "number": "week-00005",
+      "udownloaders_total": 8771287
+    },
+    {
+      "number": "week-00006",
+      "udownloaders_total": 10539788
+    },
+    {
+      "number": "week-00007",
+      "udownloaders_total": 12269303
+    },
+    {
+      "number": "week-00008",
+      "udownloaders_total": 13804254
+    },
+    {
+      "number": "week-00009",
+      "udownloaders_total": 15329512
+    },
+    {
+      "number": "week-00010",
+      "udownloaders_total": 16882884
+    },
+    {
+      "number": "week-00011",
+      "udownloaders_total": 18332352
+    },
+    {
+      "number": "week-00012",
+      "udownloaders_total": 19752043
+    },
+    {
+      "number": "week-00013",
+      "udownloaders_total": 21163005
+    },
+    {
+      "number": "week-00014",
+      "udownloaders_total": 22542327
+    },
+    {
+      "number": "week-00015",
+      "udownloaders_total": 23913112
+    },
+    {
+      "number": "week-00016",
+      "udownloaders_total": 25293035
+    },
+    {
+      "number": "week-00017",
+      "udownloaders_total": 26644137
+    },
+    {
+      "number": "week-00018",
+      "udownloaders_total": 28008712
+    },
+    {
+      "number": "week-00019",
+      "udownloaders_total": 29367620
+    },
+    {
+      "number": "week-00020",
+      "udownloaders_total": 30863218
+    },
+    {
+      "number": "week-00021",
+      "udownloaders_total": 32490089
+    },
+    {
+      "number": "week-00022",
+      "udownloaders_total": 33733182
+    },
+    {
+      "number": "week-00023",
+      "udownloaders_total": 35117845
+    },
+    {
+      "number": "week-00024",
+      "udownloaders_total": 36561263
+    },
+    {
+      "number": "week-00025",
+      "udownloaders_total": 38393032
+    },
+    {
+      "number": "week-00026",
+      "udownloaders_total": 40810913
+    }
+  ]
+}

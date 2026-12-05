@@ -1,0 +1,78 @@
+{
+  "collection_key": "fantasmas-01",
+  "source_collection_key": "fantasmas-01",
+  "sample_duration": "2024-06-08-to-2024-08-23",
+  "replaces_week_blob": "2244eea7ad1290fc52ead2a32f073cc549203ced",
+  "sources": {
+    "weekly_totals": {
+      "repository": "alpha60-devops/alpha60-results-2024",
+      "revision": "7e72a2240abbe1453f62e7dbc4f5e3386ef83758",
+      "path": "data/json/fantasmas-01-week.json",
+      "sha256": "88527b7d4e1df37de50c39a3f109fdfb8572beaa3ef1602b8e7e44f7527f084d"
+    },
+    "weekly_dates": {
+      "repository": "bdekoz/alpha60-results",
+      "revision": "c767c240e94acc2207612f45b2b8c81576018332",
+      "path": "data.v1/csv/week-ubtiha/fantasmas-01-weeks.csv",
+      "sha256": "804b11695b81a7a1b56d1f7b73299b3698e1eae6dc3295f09218065ca755dda1"
+    },
+    "daily_dates": {
+      "repository": "bdekoz/alpha60-results",
+      "revision": "c767c240e94acc2207612f45b2b8c81576018332",
+      "path": "data.v1/csv/day-ubtiha/fantasmas-01-days.csv",
+      "sha256": "0e26fb23b1b2638ca16ad2422f764e98bc37debbe97580b9f5be74eec7b0e4dd"
+    },
+    "annual_audit_receipt": {
+      "repository": "alpha60-devops/alpha60-results-2024",
+      "revision": "7e72a2240abbe1453f62e7dbc4f5e3386ef83758",
+      "path": "data/txt/year-2024-baseline-v2-receipts/fantasmas-01.json",
+      "sha256": "99fe733e29a0e9d8d89326264572e2dfb16d9db423e16b6fec215fff49ee1f28"
+    }
+  },
+  "collection_week": [
+    {
+      "number": "week-00001",
+      "udownloaders_total": 112077
+    },
+    {
+      "number": "week-00002",
+      "udownloaders_total": 293872
+    },
+    {
+      "number": "week-00003",
+      "udownloaders_total": 583810
+    },
+    {
+      "number": "week-00004",
+      "udownloaders_total": 977318
+    },
+    {
+      "number": "week-00005",
+      "udownloaders_total": 1483332
+    },
+    {
+      "number": "week-00006",
+      "udownloaders_total": 2027498
+    },
+    {
+      "number": "week-00007",
+      "udownloaders_total": 2745461
+    },
+    {
+      "number": "week-00008",
+      "udownloaders_total": 3548698
+    },
+    {
+      "number": "week-00009",
+      "udownloaders_total": 4350465
+    },
+    {
+      "number": "week-00010",
+      "udownloaders_total": 5078522
+    },
+    {
+      "number": "week-00011",
+      "udownloaders_total": 5790656
+    }
+  ]
+}
